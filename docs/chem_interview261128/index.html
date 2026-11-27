@@ -1,0 +1,701 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#ffffff"><title>면접 운영 타임라인 · POSTECH 화학과</title><style>:root{color-scheme:light;--ink:#242935;--soft:#59616a;--wine:#79264a;--green:#286050;--line:#dcded9;--paper:#f7f7f4;font:100%/1.5 "Pretendard","Malgun Gothic",system-ui,sans-serif;color:var(--ink);background:var(--paper)}*{box-sizing:border-box}body{margin:0}.defs{position:absolute;width:0;height:0;overflow:hidden}header{background:#412137;color:#fff}.bar,main{width:min(1344px,100%);margin:auto;padding-inline:clamp(14px,3vw,46px)}.bar{display:flex;align-items:center;gap:13px;min-height:51px}.rightdate{margin-left:auto;font-size:.9rem;color:#f7e8f0}.intro{display:flex;justify-content:space-between;gap:16px;align-items:center;margin:25px 0 20px}.kicker{margin:0;color:var(--wine);font-size:.9rem;font-weight:750}.intro h1{font-size:clamp(1.58rem,3vw,2.6rem);letter-spacing:-.07em;line-height:1.25;margin:.15em 0}.hmeta{display:flex;flex-wrap:wrap;gap:9px;align-items:center;color:var(--soft);margin:7px 0 0;font-size:.9rem}.hmeta b{font-variant-numeric:tabular-nums;font-weight:620}.state{border:1px solid #c6d5cc;border-radius:20px;background:#e8f0e9;color:#2f5846;padding:2px 9px;font-weight:750}.clockcard{padding:9px 16px;border-radius:12px;background:white;border:1px solid #d8c6d0;min-width:178px;display:grid;line-height:1.3}.clockcard>span{font-weight:750;font-size:.86rem}.clockcard small{font-size:.77rem;color:#65636a}.clockcard>span small{margin-left:4px}.clockcard time{font:650 clamp(1.55rem,3vw,2.2rem)/1.18 ui-monospace,Consolas,monospace;letter-spacing:-.055em;color:var(--wine);font-variant-numeric:tabular-nums}.layout{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(300px,1fr);gap:16px;align-items:start}.panel{background:white;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 2px 5px #202a2010}.head{display:flex;align-items:center;justify-content:space-between;gap:7px;padding:13px 17px;border-bottom:1px solid var(--line)}h2,h3,p{overflow-wrap:break-word}.head h2{font-size:1.08rem;letter-spacing:-.04em;display:flex;align-items:center;gap:8px;margin:0}.head span,.filter label{color:var(--soft);font-size:.87rem}.head svg{width:22px;height:22px;stroke:var(--wine);stroke-width:1.8;fill:none;stroke-linecap:round;stroke-linejoin:round}#mapArt{background:#f4f6f1;aspect-ratio:846/456;padding:.2% .4%}.mapfoot{padding:7px 14px;display:flex;gap:13px;align-items:center;font-size:.82rem;color:#4e5a54;border-top:1px solid var(--line);flex-wrap:wrap}.mapfoot span{display:inline-flex;align-items:center;gap:5px}.mapfoot b{font-weight:650;margin-left:auto}.dash{width:19px;border-top:2px dashed #276659}.ring{font:700 .68rem/1.1 Arial;border:1px solid #357261;border-radius:50%;color:#357261}.context{background:#eaf0e9;padding:9px 15px;font-size:.94rem;color:#304c40}h3{margin:0 0 7px;font-size:1rem}.empty{color:#57645e;background:#f1f4f0;border-radius:8px;padding:14px;line-height:1.5}.upitem+.upitem{margin-top:7px}.smallrow{display:flex;justify-content:space-between;gap:6px;font-size:.87rem;font-weight:650;color:#74334c}.upitem b{display:block;margin:3px 0;line-height:1.38;word-break:keep-all}.upitem small{color:#525c5d}.upitem{border-radius:7px;border:1px solid #dedfd9;padding:8px 11px}.upitem time{font-variant-numeric:tabular-nums}.upitem em{color:var(--green);font-weight:600;font-style:normal}.progress,.extra{margin-top:12px}.progress #current{display:flex;flex-wrap:wrap;gap:8px;padding:12px 15px}.job{border-left:3px solid #789386;background:#f1f5f1;padding:6px 11px;min-width:145px;flex:1}.job small,.job strong{display:block}.job small{color:#52635a}.extra summary{padding:12px 16px;cursor:pointer;font-weight:750}.extra summary small{color:var(--soft);font-weight:550;margin-left:5px}.content{padding:0 16px 16px}.settings{max-width:690px}.settings p{color:var(--soft);font-size:.9rem}.settings p:empty{display:none}.row,.filter{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.row input[type=text]{flex:1;max-width:260px}.row label{display:inline-flex;gap:6px;align-items:center}.row input[type=checkbox]{width:18px;height:18px;accent-color:var(--wine)}button,select,.row input[type=text]{font:inherit;padding:7px 10px;border:1px solid #b8bdb8;border-radius:7px;color:var(--ink);background:white}button{cursor:pointer}button:disabled{color:#6f756e;background:#f2f3f0;cursor:default}button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #aa6686;outline-offset:2px}#list{list-style:none;margin:10px 0 0;padding:0;max-height:48vh;overflow:auto;overscroll-behavior:contain}#list li{padding:8px 6px;border-top:1px solid #e3e5df;font-size:.92rem}#list li.now{border-left:3px solid #567762;background:#eef3ed}#list time{font-variant-numeric:tabular-nums;color:#53635b;font-weight:650}#list small{display:block;color:#5b6260}.roomcodes{font-size:.86rem;color:#57665f}.roomcodes summary{padding:4px 0;font-weight:550}main{padding-bottom:32px}.empty,.context,.job,.hmeta{word-break:keep-all;overflow-wrap:anywhere}
+@media(max-width:830px){.layout{grid-template-columns:1fr}.intro{margin:17px 0 12px}.layout{gap:10px}.clockcard{min-width:145px}.head{padding:10px 13px}.progress,.extra{margin-top:10px}}
+@media(max-width:530px){.bar{min-height:44px}.rightdate{font-size:.81rem}.intro{gap:8px}.kicker{font-size:.76rem}.intro h1{font-size:clamp(1.2rem,5.2vw,1.55rem)}.clockcard{padding:7px 9px;min-width:111px}.clockcard>span{font-size:.74rem}.clockcard small{font-size:.68rem}.clockcard time{font-size:1.48rem}.hmeta{font-size:.75rem;gap:5px}.mapfoot{gap:8px;padding:6px 9px;font-size:.76rem}.mapfoot b{font-size:.75rem}.context{font-size:.85rem}}
+
+.transit{padding:9px 16px;background:#edf3ed;border-bottom:1px solid #d7e2d6;color:#355646;display:flex;gap:10px;align-items:center;font-size:.9rem}.transit[hidden]{display:none}.transit i{width:clamp(22px,7vw,80px);height:2px;background:repeating-linear-gradient(90deg,#4d7963 0 5px,transparent 5px 9px);animation:lead 1.5s linear infinite}.transit strong{font-size:.95rem}.transit small{margin-left:auto}.transit.static i{animation:none}@keyframes lead{to{background-position:18px 0}}@media(prefers-reduced-motion:reduce){.transit i{animation:none}}
+header{background:#fff;color:var(--ink);border-bottom:1px solid var(--line)}
+.bar{min-height:54px;justify-content:space-between}
+.department-logo{width:clamp(122px,19vw,152px);height:auto;display:block}
+.rightdate{color:var(--soft);white-space:nowrap;font-variant-numeric:tabular-nums}
+.layout{grid-template-areas:"map jobs" "upcoming jobs"}
+.map{grid-area:map;min-width:0}
+.upcoming{grid-area:upcoming}
+.upcoming #next{padding:12px 16px}
+.layout>.progress{grid-area:jobs;margin:0}
+#alerts{border-bottom:1px solid var(--line)}
+.alert-idle{margin:0;padding:8px 16px;color:#52615a;background:#f3f6f2;font-size:.9rem}
+.active-alert{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:start;column-gap:10px;padding:9px 15px;background:#fff3f7;border-inline-start:4px solid #9c3158}
+.active-alert+.active-alert{border-top:1px solid #dfc5d0}
+.active-alert.onTime{background:#fbe8ef;border-inline-start-color:#8b1747}
+.active-alert.advance{background:#f3f6f3;border-inline-start-color:#688575}
+.alert-timing{min-width:4.4em;display:inline-flex;justify-content:center;gap:.15em;align-items:baseline;margin-top:1px;padding:2px 7px;background:#862449;color:white;border-radius:4px;font-size:.85rem;font-weight:750;font-variant-numeric:tabular-nums;white-space:nowrap}
+.advance .alert-timing{background:#375c4b}
+.active-alert strong,.active-alert small{display:block;word-break:keep-all;overflow-wrap:anywhere}
+.active-alert strong{font-size:1.02rem;color:#392431;line-height:1.4}
+.active-alert small{font-size:.82rem;color:#5e535b;margin-top:2px;font-variant-numeric:tabular-nums}
+@media(max-width:830px){.layout{grid-template-areas:"map" "upcoming" "jobs"}.upcoming #next{padding:10px 12px}}
+@media(max-width:530px){.bar{min-height:48px}.active-alert{padding:8px 10px;column-gap:8px}.alert-idle{padding:7px 12px}}
+/* Staff shortcuts sit outside the live alert region. */
+.staff-links{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.staff-links a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:7px 15px;border:1px solid #c6c9c5;border-radius:8px;background:#fff;color:var(--ink);font-size:.94rem;font-weight:700;text-decoration:none;line-height:1.3}
+.staff-links .chat-link{background:#fee500;border-color:#deca26;color:#2d241c}
+.staff-links a:hover{text-decoration:underline;text-underline-offset:3px}
+.staff-links a:focus-visible{outline:3px solid var(--wine);outline-offset:2px}
+@media(max-width:530px){.staff-links{margin-bottom:10px}.staff-links a{flex:1 1 auto;padding-inline:10px}}
+</style></head><body><svg class="defs" aria-hidden="true"><defs>
+<symbol id="i-motor" viewBox="0 0 24 24"><rect x="8.5" y="4" width="7" height="16" rx="2"/><path d="M5 8q-2 4 0 8M2 6q-3 6 0 12m17-10q2 4 0 8m3-10q3 6 0 12"/></symbol><symbol id="i-map" viewBox="0 0 24 24"><path d="m3 8 9-5 9 5-9 5zM3 12l9 5 9-5M3 16l9 5 9-5"/></symbol><symbol id="i-bell" viewBox="0 0 24 24"><path d="M4 17h16l-2-3V9a6 6 0 0 0-12 0v5zM10 20h4"/></symbol><symbol id="i-silent" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3zM16 9l5 6m0-6-5 6"/></symbol><symbol id="i-play" viewBox="0 0 24 24"><path d="m7 4 12 8-12 8z" fill="currentColor" stroke-width="1"/></symbol><symbol id="i-pause" viewBox="0 0 24 24"><path d="M7 5v14M16 5v14" stroke-width="4"/></symbol><symbol id="i-prev" viewBox="0 0 24 24"><path d="M6 5v14m12-14-9 7 9 7z"/></symbol><symbol id="i-next" viewBox="0 0 24 24"><path d="M18 5v14M6 5l9 7-9 7z"/></symbol><symbol id="i-replay" viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/></symbol><symbol id="i-full" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></symbol></defs></svg>
+
+<header><div class="bar"><img class="department-logo" alt="POSTECH 화학과" width="540" height="110" src="data:image/webp;base64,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"><span class="rightdate">2026. 11. 28. (토)</span></div></header>
+<main><div class="intro"><div><p class="kicker">2027학년도 학부 입시 · 면접 진행요원</p><h1>면접 운영 타임라인</h1><p class="hmeta"><span id="state" class="state">운영 대기</span><span>운영 시간 <b>08:50–17:30</b></span></p></div><div class="clockcard"><span>현재 시각 <small>한국시간</small></span><time id="clock">--:--:--</time><small id="clockdate"></small></div></div>
+<nav class="staff-links" aria-label="진행요원 바로가기">
+  <a class="chat-link" href="https://open.kakao.com/o/gVtD3vYi" target="_blank" rel="noopener noreferrer" aria-label="면접 진행요원 오픈채팅 (새 창)">면접 진행요원 오픈채팅</a>
+  <a href="https://chem-interview-live-20261128.remin20.chatgpt.site/rehearsal" target="_blank" rel="noopener noreferrer" aria-label="리허설 바로가기 (새 창)">리허설 바로가기</a>
+</nav>
+<div class="layout"><section class="panel map"><div class="head"><h2><svg><use href="#i-map"/></svg>층별 동선</h2><span>화학관</span></div><div id="alerts" role="status" aria-label="현재 알림" aria-atomic="true"></div><div class="transit" id="transit" hidden></div><div id="mapArt"></div><div class="mapfoot"><span><i class="dash"></i>인솔 방향</span><span><i class="ring">✓</i>도착·인계</span><b id="mapScope"></b></div><div class="context" id="mapNote"></div></section>
+<section class="panel upcoming"><div class="head"><h2><svg aria-hidden="true"><use href="#i-bell"/></svg>다음 알림</h2></div><div id="next"></div></section>
+<section class="panel progress"><div class="head"><h2>진행 중인 업무</h2><span id="currentCount"></span></div><div id="current"></div></section></div>
+<details class="panel extra"><summary>전체 시간표 <small>127건</small></summary><div class="content"><div class="filter"><label for="session">운영 구간</label><select id="session"><option>전체</option><option>오전</option><option>오후</option></select><button type="button" id="locate">현재 일정 찾기</button></div><ol id="list"></ol></div></details>
+<details class="panel extra"><summary>무음 알림 설정 · 진동 테스트</summary><div class="content settings"><p>휴대전화의 자동 날짜·시간을 켜고 이 화면을 열어 두세요. 화면 잠금이나 다른 앱 사용 중에는 알림이 지연되거나 생략될 수 있습니다. 다시 열면 현재 시각에 맞춰 표시합니다.</p><div class="row"><label><input type="checkbox" id="vib">진동 사용</label><button type="button" id="testVib">진동 테스트</button></div><p id="vibNote" role="status"></p><label for="offsets">사전 알림 시점 (초)</label><div class="row"><input id="offsets" type="text" value="90" maxlength="48" aria-describedby="offsetHint"><button type="button" id="save">적용</button></div><p id="offsetHint">기본 90초 전입니다. 여러 시점은 쉼표로 구분하여 최대 5개까지 입력하세요. 비워 두면 사전 알림이 꺼집니다.</p><p id="offsetResult" role="status"></p></div></details></main><noscript>실시간 시계와 알림을 사용하려면 브라우저에서 자바스크립트를 켜 주세요.</noscript>
+<script type="application/json" id="schedule">{"date":"2026-11-28","events":[{"id":"am/fixed/toChem","section":"오전","n":0,"block":"toChem","start":31800,"end":32700,"title":"강당에서 화학관으로 인솔","kind":"고정 일정","staff":"학생 인솔","src":"","dest":"","places":"면접 전·후 대기장","mode":"사전·정각"},{"id":"am/fixed/entry","section":"오전","n":0,"block":"entry","start":32700,"end":33000,"title":"오전 입실","kind":"고정 일정","staff":"면접 전·후 대기장","src":"","dest":"","places":"면접 전·후 대기장","mode":"알림 없음"},{"id":"am/fixed/phoneReturn","section":"오전","n":0,"block":"phoneReturn","start":33000,"end":33600,"title":"휴대전화 반납","kind":"고정 일정","staff":"면접 전·후 대기장","src":"","dest":"","places":"면접 전·후 대기장","mode":"알림 없음"},{"id":"am/1/device","section":"오전","n":1,"block":"device","start":33600,"end":33900,"title":"전자기기 확인","kind":"안내·알림","staff":"면접 전·후 대기장, 스마트안경 탐지","src":"","dest":"","places":"면접 전·후 대기장","mode":"사전·정각"},{"id":"am/1/moveEntry","section":"오전","n":1,"block":"moveEntry","start":33900,"end":34200,"title":"학생 인솔 후 고사장 이동","kind":"이동","staff":"학생 이동","src":"면접 전·후 대기장","dest":"고사장 A~H","places":"면접 전·후 대기장, 고사장 A~H","mode":"사전·정각"},{"id":"am/1/first","section":"오전","n":1,"block":"first","start":34200,"end":35100,"title":"01그룹 개인면접","kind":"면접","staff":"고사장","src":"","dest":"","places":"고사장 A~H","mode":"사전","codes":{"A":"03A-01","B":"03B-01","C":"03C-01","D":"03D-01","E":"03E-01","F":"03F-01","G":"03G-01","H":"03H-01"}},{"id":"am/2/device","section":"오전","n":2,"block":"device","start":34800,"end":35100,"title":"전자기기 확인","kind":"안내·알림","staff":"면접 전·후 대기장, 스마트안경 탐지","src":"","dest":"","places":"면접 전·후 대기장","mode":"사전·정각"},{"id":"am/1/firstKnock","section":"오전","n":1,"block":"firstKnock","start":35040,"end":35040,"title":"개인면접 노크","kind":"안내·알림","staff":"고사장","src":"","dest":"","places":"고사장 A~H","mode":"사전·5초·정각"},{"id":"am/1/firstEnd","section":"오전","n":1,"block":"firstEnd","start":35100,"end":35100,"title":"개인면접 종료","kind":"안내·알림","staff":"고사장","src":"","dest":"","places":"고사장 A~H","mode":"사전·5초·정각"},{"id":"am/2/moveEntry","section":"오전","n":2,"block":"moveEntry","start":35100,"end":35400,"title":"학생 인솔 후 고사장 이동","kind":"이동","staff":"학생 이동","src":"면접 전·후 대기장","dest":"고사장 A~H","places":"면접 전·후 대기장, 고사장 A~H","mode":"사전·정각"},{"id":"am/1/moveRead","section":"오전","n":1,"block":"moveRead","start":35100,"end":35400,"title":"학생 인솔 후 문제열람실(401호) 이동","kind":"이동","staff":"학생 이동","src":"고사장 A~H","dest":"문제열람실","places":"고사장 A~H, 문제열람실","mode":"사전·정각"},{"id":"am/1/readStart","section":"오전","n":1,"block":"readStart","start":35400,"end":39900,"title":"문제열람(개인과제 수행)","kind":"안내·알림","staff":"문제열람실","src":"","dest":"","places":"문제열람실","mode":"사전·5초·정각"},{"id":"am/2/first","section":"오전","n":2,"block":"first","start":35400,"end":36300,"title":"02그룹 개인면접","kind":"면접","staff":"고사장","src":"","dest":"","places":"고사장 A~H","mode":"사전","codes":{"A":"03A-02","B":"03B-02","C":"03C-02","D":"03D-02","E":"03E-02","F":"03F-02","G":"03G-02","H":"03H-02"}},{"id":"am/3/device","section":"오전","n":3,"block":"device","start":36000,"end":36300,"title":"전자기기 확인","kind":"안내·알림","staff":"면접 전·후 대기장, 스마트안경 탐지","src":"","dest":"","places":"면접 전·후 대기장","mode":"사전·정각"},{"id":"am/2/firstKnock","section":"오전","n":2,"block":"firstKnock","start":36240,"end":36240,"title":"개인면접 노크","kind":"안내·알림","staff":"고사장","src":"","dest":"","places":"고사장 A~H","mode":"사전·5초·정각"},{"id":"am/2/firstEnd","section":"오전","n":2,"block":"firstEnd","start":36300,"end":36300,"title":"개인면접 종료","kind":"안내·알림","staff":"고사장","src":"","dest":"","places":"고사장 A~H","mode":"사전·5초·정각"},{"id":"am/3/moveEntry","section":"오전","n":3,"block":"moveEntry","start":36300,"end":36600,"title":"학생 인솔 후 고사장 이동","kind":"이동","staff":"학생 이동","src":"면접 전·후 대기장","dest":"고사장 A~H","places":"면접 전·후 대기장, 고사장 A~H","mode":"사전·정각"},{"id":"am/2/moveRead","section":"오전","n":2,"block":"moveRead","start":36300,"end":36600,"title":"학생 인솔 후 문제열람실(401호) 이동","kind":"이동","staff":"학생 이동","src":"고사장 A~H","dest":"문제열람실","places":"고사장 A~H, 문제열람실","mode":"사전·정각"},{"id":"am/2/readStart","section":"오전","n":2,"block":"readStart","start":36600,"end":41100,"title":"문제열람(개인과제 수행)","kind":"안내·알림","staff":"문제열람실","src":"","dest":"","places":"문제열람실","mode":"사전·5초·정각"},{"id":"am/3/first","section":"오전","n":3,"block":"first","start":36600,"end":37500,"title":"03그룹 개인면접","kind":"면접","staff":"고사장","src":"","dest":"","places":"고사장 A~H","mode":"사전","codes":{"A":"03A-03","B":"03B-03","C":"03C-03","D":"03D-03","E":"03E-03","F":"03F-03","G":"03G-03","H":"03H-03"}},{"id":"am/4/device","section":"오전","n":4,"block":"device","start":37200,"end":37500,"title":"전자기기 확인","kind":"안내·알림","staff":"면접 전·후 대기장, 스마트안경 탐지","src":"","dest":"","places":"면접 전·후 대기장","mode":"사전·정각"},{"id":"am/3/firstKnock","section":"오전","n":3,"block":"firstKnock","start":37440,"end":37440,"title":"개인면접 노크","kind":"안내·알림","staff":"고사장","src":"","dest":"","places":"고사장 A~H","mode":"사전·5초·정각"},{"id":"am/3/firstEnd","section":"오전","n":3,"block":"firstEnd","start":37500,"end":37500,"title":"개인면접 종료","kind":"안내·알림","staff":"고사장","src":"","dest":"","places":"고사장 A~H","mode":"사전·5초·정각"},{"id":"am/4/moveEntry","section":"오전","n":4,"block":"moveEntry","start":37500,"end":37800,"title":"학생 인솔 후 고사장 이동","kind":"이동","staff":"학생 이동","src":"면접 전·후 대기장","dest":"고사장 A~H","places":"면접 전·후 대기장, 고사장 A~H","mode":"사전·정각"},{"id":"am/3/moveRead","section":"오전","n":3,"block":"moveRead","start":37500,"end":37800,"title":"학생 인솔 후 문제열람실(401호) 이동","kind":"이동","staff":"학생 이동","src":"고사장 A~H","dest":"문제열람실","places":"고사장 A~H, 문제열람실","mode":"사전·정각"},{"id":"am/3/readStart","section":"오전","n":3,"block":"readStart","start":37800,"end":42300,"title":"문제열람(개인과제 수행)","kind":"안내·알림","staff":"문제열람실","src":"","dest":"","places":"문제열람실","mode":"사전·5초·정각"},{"id":"am/4/first","section":"오전","n":4,"block":"first","start":37800,"end":38700,"title":"04그룹 개인면접","kind":"면접","staff":"고사장","src":"","dest":"","places":"고사장 A~H","mode":"사전","codes":{"A":"03A-04","B":"03B-04","C":"03C-04","D":"03D-04","E":"03E-04","F":"03F-04","G":"03G-04","H":"03H-04"}},{"id":"am/4/firstKnock","section":"오전","n":4,"block":"firstKnock","start":38640,"end":38640,"title":"개인면접 노크","kind":"안내·알림","staff":"고사장","src":"","dest":"","places":"고사장 A~H","mode":"사전·5초·정각"},{"id":"am/4/firstEnd","section":"오전","n":4,"block":"firstEnd","start":38700,"end":38700,"title":"개인면접 종료","kind":"안내·알림","staff":"고사장","src":"","dest":"","places":"고사장 A~H","mode":"사전·5초·정각"},{"id":"am/4/moveRead","section":"오전","n":4,"block":"moveRead","start":38700,"end":39000,"title":"학생 인솔 후 문제열람실(401호) 이동","kind":"이동","staff":"학생 이동","src":"고사장 A~H","dest":"문제열람실","places":"고사장 A~H, 문제열람실","mode":"사전·정각"},{"id":"am/4/readStart","section":"오전","n":4,"block":"readStart","start":39000,"end":43500,"title":"문제열람(개인과제 수행)","kind":"안내·알림","staff":"문제열람실","src":"","dest":"","places":"문제열람실","mode":"사전·5초·정각"},{"id":"am/fixed/break","section":"오전","n":0,"block":"break","start":39000,"end":40200,"title":"고사장 휴식","kind":"고정 일정","staff":"총괄, 고사장","src":"","dest":"","places":"고사장 A~H","mode":"알림 없음"},{"id":"am/1/readWarn","section":"오전","n":1,"block":"readWarn","start":39720,"end":39720,"title":"문제열람(개인과제 수행) 종료 사전 안내","kind":"안내·알림","staff":"문제열람실","src":"","dest":"","places":"문제열람실","mode":"사전·5초·정각"},{"id":"am/1/readEnd","section":"오전","n":1,"block":"readEnd","start":39900,"end":39900,"title":"문제열람(개인과제 수행) 종료","kind":"안내·알림","staff":"문제열람실","src":"","dest":"","places":"문제열람실","mode":"사전·5초·정각"},{"id":"am/1/moveFinal","section":"오전","n":1,"block":"moveFinal","start":39900,"end":40200,"title":"학생 인솔 후 고사장 이동","kind":"이동","staff":"학생 이동","src":"문제열람실","dest":"고사장 A~H","places":"문제열람실, 고사장 A~H","mode":"사전·정각"},{"id":"am/1/second","section":"오전","n":1,"block":"second","start":40200,"end":41220,"title":"01그룹 개인과제 면접","kind":"면접","staff":"고사장","src":"","dest":"","places":"고사장 A~H","mode":"사전","codes":{"A":"03H-01","B":"03A-01","C":"03B-01","D":"03C-01","E":"03D-01","F":"03E-01","G":"03F-01","H":"03G-01"}},{"id":"am/2/readWarn","section":"오전","n":2,"block":"readWarn","start":40920,"end":40920,"title":"문제열람(개인과제 수행) 종료 사전 안내","kind":"안내·알림","staff":"문제열람실","src":"","dest":"","places":"문제열람실","mode":"사전·5초·정각"},{"id":"am/2/readEnd","section":"오전","n":2,"block":"readEnd","start":41100,"end":41100,"title":"문제열람(개인과제 수행) 종료","kind":"안내·알림","staff":"문제열람실","src":"","dest":"","places":"문제열람실","mode":"사전·5초·정각"},{"id":"am/2/moveFinal","section":"오전","n":2,"block":"moveFinal","start":41100,"end":41400,"title":"학생 인솔 후 고사장 이동","kind":"이동","staff":"학생 이동","src":"문제열람실","dest":"고사장 A~H","places":"문제열람실, 고사장 A~H","mode":"사전·정각"},{"id":"am/1/secondKnock","section":"오전","n":1,"block":"secondKnock","start":41160,"end":41160,"title":"개인과제 면접 노크","kind":"안내·알림","staff":"고사장","src":"","dest":"","places":"고사장 A~H","mode":"사전·5초·정각"},{"id":"am/1/secondEnd","section":"오전","n":1,"block":"secondEnd","start":41220,"end":41220,"title":"개인과제 면접 종료","kind":"안내·알림","staff":"고사장","src":"","dest":"","places":"고사장 A~H","mode":"사전·5초·정각"},{"id":"am/1/moveBack","section":"오전","n":1,"block":"moveBack","start":41220,"end":41400,"title":"학생 인솔 후 면접 전·후 대기장(400호) 이동","kind":"이동","staff":"학생 이동","src":"고사장 A~H","dest":"면접 전·후 대기장","places":"고사장 A~H, 면접 전·후 대기장","mode":"사전·정각"},{"id":"am/1/complete","section":"오전","n":1,"block":"complete","start":41400,"end":41400,"title":"면접 전·후 대기장 도착","kind":"안내·알림","staff":"면접 전·후 대기장, 총괄","src":"","dest":"","places":"면접 전·후 대기장","mode":"알림 없음"},{"id":"am/2/second","section":"오전","n":2,"block":"second","start":41400,"end":42420,"title":"02그룹 개인과제 면접","kind":"면접","staff":"고사장","src":"","dest":"","places":"고사장 A~H","mode":"사전","codes":{"A":"03H-02","B":"03A-02","C":"03B-02","D":"03C-02","E":"03D-02","F":"03E-02","G":"03F-02","H":"03G-02"}},{"id":"am/3/readWarn","section":"오전","n":3,"block":"readWarn","start":42120,"end":42120,"title":"문제열람(개인과제 수행) 종료 사전 안내","kind":"안내·알림","staff":"문제열람실","src":"","dest":"","places":"문제열람실","mode":"사전·5초·정각"},{"id":"am/3/readEnd","section":"오전","n":3,"block":"readEnd","start":42300,"end":42300,"title":"문제열람(개인과제 수행) 종료","kind":"안내·알림","staff":"문제열람실","src":"","dest":"","places":"문제열람실","mode":"사전·5초·정각"},{"id":"am/3/moveFinal","section":"오전","n":3,"block":"moveFinal","start":42300,"end":42600,"title":"학생 인솔 후 고사장 이동","kind":"이동","staff":"학생 이동","src":"문제열람실","dest":"고사장 A~H","places":"문제열람실, 고사장 A~H","mode":"사전·정각"},{"id":"am/2/secondKnock","section":"오전","n":2,"block":"secondKnock","start":42360,"end":42360,"title":"개인과제 면접 노크","kind":"안내·알림","staff":"고사장","src":"","dest":"","places":"고사장 A~H","mode":"사전·5초·정각"},{"id":"am/2/secondEnd","section":"오전","n":2,"block":"secondEnd","start":42420,"end":42420,"title":"개인과제 면접 종료","kind":"안내·알림","staff":"고사장","src":"","dest":"","places":"고사장 A~H","mode":"사전·5초·정각"},{"id":"am/2/moveBack","section":"오전","n":2,"block":"moveBack","start":42420,"end":42600,"title":"학생 인솔 후 면접 전·후 대기장(400호) 이동","kind":"이동","staff":"학생 이동","src":"고사장 A~H","dest":"면접 전·후 대기장","places":"고사장 A~H, 면접 전·후 대기장","mode":"사전·정각"},{"id":"am/2/complete","section":"오전","n":2,"block":"complete","start":42600,"end":42600,"title":"면접 전·후 대기장 도착","kind":"안내·알림","staff":"면접 전·후 대기장, 총괄","src":"","dest":"","places":"면접 전·후 대기장","mode":"알림 없음"},{"id":"am/3/second","section":"오전","n":3,"block":"second","start":42600,"end":43620,"title":"03그룹 개인과제 면접","kind":"면접","staff":"고사장","src":"","dest":"","places":"고사장 A~H","mode":"사전","codes":{"A":"03H-03","B":"03A-03","C":"03B-03","D":"03C-03","E":"03D-03","F":"03E-03","G":"03F-03","H":"03G-03"}},{"id":"am/4/readWarn","section":"오전","n":4,"block":"readWarn","start":43320,"end":43320,"title":"문제열람(개인과제 수행) 종료 사전 안내","kind":"안내·알림","staff":"문제열람실","src":"","dest":"","places":"문제열람실","mode":"사전·5초·정각"},{"id":"am/4/readEnd","section":"오전","n":4,"block":"readEnd","start":43500,"end":43500,"title":"문제열람(개인과제 수행) 종료","kind":"안내·알림","staff":"문제열람실","src":"","dest":"","places":"문제열람실","mode":"사전·5초·정각"},{"id":"am/4/moveFinal","section":"오전","n":4,"block":"moveFinal","start":43500,"end":43800,"title":"학생 인솔 후 고사장 이동","kind":"이동","staff":"학생 이동","src":"문제열람실","dest":"고사장 A~H","places":"문제열람실, 고사장 A~H","mode":"사전·정각"},{"id":"am/3/secondKnock","section":"오전","n":3,"block":"secondKnock","start":43560,"end":43560,"title":"개인과제 면접 노크","kind":"안내·알림","staff":"고사장","src":"","dest":"","places":"고사장 A~H","mode":"사전·5초·정각"},{"id":"am/3/secondEnd","section":"오전","n":3,"block":"secondEnd","start":43620,"end":43620,"title":"개인과제 면접 종료","kind":"안내·알림","staff":"고사장","src":"","dest":"","places":"고사장 A~H","mode":"사전·5초·정각"},{"id":"am/3/moveBack","section":"오전","n":3,"block":"moveBack","start":43620,"end":43800,"title":"학생 인솔 후 면접 전·후 대기장(400호) 이동","kind":"이동","staff":"학생 이동","src":"고사장 A~H","dest":"면접 전·후 대기장","places":"고사장 A~H, 면접 전·후 대기장","mode":"사전·정각"},{"id":"am/3/complete","section":"오전","n":3,"block":"complete","start":43800,"end":43800,"title":"면접 전·후 대기장 도착","kind":"안내·알림","staff":"면접 전·후 대기장, 총괄","src":"","dest":"","places":"면접 전·후 대기장","mode":"알림 없음"},{"id":"am/4/second","section":"오전","n":4,"block":"second","start":43800,"end":44820,"title":"04그룹 개인과제 면접","kind":"면접","staff":"고사장","src":"","dest":"","places":"고사장 A~H","mode":"사전","codes":{"A":"03H-04","B":"03A-04","C":"03B-04","D":"03C-04","E":"03D-04","F":"03E-04","G":"03F-04","H":"03G-04"}},{"id":"am/4/secondKnock","section":"오전","n":4,"block":"secondKnock","start":44760,"end":44760,"title":"개인과제 면접 노크","kind":"안내·알림","staff":"고사장","src":"","dest":"","places":"고사장 A~H","mode":"사전·5초·정각"},{"id":"am/4/secondEnd","section":"오전","n":4,"block":"secondEnd","start":44820,"end":44820,"title":"개인과제 면접 종료","kind":"안내·알림","staff":"고사장","src":"","dest":"","places":"고사장 A~H","mode":"사전·5초·정각"},{"id":"am/4/moveBack","section":"오전","n":4,"block":"moveBack","start":44820,"end":45000,"title":"학생 인솔 후 면접 전·후 대기장(400호) 이동","kind":"이동","staff":"학생 이동","src":"고사장 A~H","dest":"면접 전·후 대기장","places":"고사장 A~H, 면접 전·후 대기장","mode":"사전·정각"},{"id":"am/4/complete","section":"오전","n":4,"block":"complete","start":45000,"end":45000,"title":"면접 전·후 대기장 도착","kind":"안내·알림","staff":"면접 전·후 대기장, 총괄","src":"","dest":"","places":"면접 전·후 대기장","mode":"알림 없음"},{"id":"am/fixed/lunch","section":"오전","n":0,"block":"lunch","start":45000,"end":50400,"title":"오전조 그룹고사장 이동 및 점심","kind":"고정 일정","staff":"총괄, 면접 전·후 대기장","src":"면접 전·후 대기장","dest":"그룹면접장","places":"면접 전·후 대기장, 그룹면접장","mode":"사전·정각"},{"id":"pm/fixed/entry","section":"오후","n":0,"block":"entry","start":45600,"end":46500,"title":"오후 입실","kind":"고정 일정","staff":"면접 전·후 대기장","src":"","dest":"","places":"면접 전·후 대기장","mode":"알림 없음"},{"id":"pm/1/device","section":"오후","n":5,"block":"device","start":51600,"end":51900,"title":"전자기기 확인","kind":"안내·알림","staff":"면접 전·후 대기장, 스마트안경 탐지","src":"","dest":"","places":"면접 전·후 대기장","mode":"사전·정각"},{"id":"pm/1/moveEntry","section":"오후","n":5,"block":"moveEntry","start":51900,"end":52200,"title":"학생 인솔 후 고사장 이동","kind":"이동","staff":"학생 이동","src":"면접 전·후 대기장","dest":"고사장 A~H","places":"면접 전·후 대기장, 고사장 A~H","mode":"사전·정각"},{"id":"pm/1/first","section":"오후","n":5,"block":"first","start":52200,"end":53100,"title":"05그룹 개인면접","kind":"면접","staff":"고사장","src":"","dest":"","places":"고사장 A~H","mode":"사전","codes":{"A":"03A-05","B":"03B-05","C":"03C-05","D":"03D-05","E":"03E-05","F":"03F-05","G":"03G-05","H":"03H-05"}},{"id":"pm/2/device","section":"오후","n":6,"block":"device","start":52800,"end":53100,"title":"전자기기 확인","kind":"안내·알림","staff":"면접 전·후 대기장, 스마트안경 탐지","src":"","dest":"","places":"면접 전·후 대기장","mode":"사전·정각"},{"id":"pm/1/firstKnock","section":"오후","n":5,"block":"firstKnock","start":53040,"end":53040,"title":"개인면접 노크","kind":"안내·알림","staff":"고사장","src":"","dest":"","places":"고사장 A~H","mode":"사전·5초·정각"},{"id":"pm/1/firstEnd","section":"오후","n":5,"block":"firstEnd","start":53100,"end":53100,"title":"개인면접 종료","kind":"안내·알림","staff":"고사장","src":"","dest":"","places":"고사장 A~H","mode":"사전·5초·정각"},{"id":"pm/2/moveEntry","section":"오후","n":6,"block":"moveEntry","start":53100,"end":53400,"title":"학생 인솔 후 고사장 이동","kind":"이동","staff":"학생 이동","src":"면접 전·후 대기장","dest":"고사장 A~H","places":"면접 전·후 대기장, 고사장 A~H","mode":"사전·정각"},{"id":"pm/1/moveRead","section":"오후","n":5,"block":"moveRead","start":53100,"end":53400,"title":"학생 인솔 후 문제열람실(401호) 이동","kind":"이동","staff":"학생 이동","src":"고사장 A~H","dest":"문제열람실","places":"고사장 A~H, 문제열람실","mode":"사전·정각"},{"id":"pm/1/readStart","section":"오후","n":5,"block":"readStart","start":53400,"end":57900,"title":"문제열람(개인과제 수행)","kind":"안내·알림","staff":"문제열람실","src":"","dest":"","places":"문제열람실","mode":"사전·5초·정각"},{"id":"pm/2/first","section":"오후","n":6,"block":"first","start":53400,"end":54300,"title":"06그룹 개인면접","kind":"면접","staff":"고사장","src":"","dest":"","places":"고사장 A~H","mode":"사전","codes":{"A":"03A-06","B":"03B-06","C":"03C-06","D":"03D-06","E":"03E-06","F":"03F-06","G":"03G-06","H":"03H-06"}},{"id":"pm/3/device","section":"오후","n":7,"block":"device","start":54000,"end":54300,"title":"전자기기 확인","kind":"안내·알림","staff":"면접 전·후 대기장, 스마트안경 탐지","src":"","dest":"","places":"면접 전·후 대기장","mode":"사전·정각"},{"id":"pm/2/firstKnock","section":"오후","n":6,"block":"firstKnock","start":54240,"end":54240,"title":"개인면접 노크","kind":"안내·알림","staff":"고사장","src":"","dest":"","places":"고사장 A~H","mode":"사전·5초·정각"},{"id":"pm/2/firstEnd","section":"오후","n":6,"block":"firstEnd","start":54300,"end":54300,"title":"개인면접 종료","kind":"안내·알림","staff":"고사장","src":"","dest":"","places":"고사장 A~H","mode":"사전·5초·정각"},{"id":"pm/3/moveEntry","section":"오후","n":7,"block":"moveEntry","start":54300,"end":54600,"title":"학생 인솔 후 고사장 이동","kind":"이동","staff":"학생 이동","src":"면접 전·후 대기장","dest":"고사장 A~H","places":"면접 전·후 대기장, 고사장 A~H","mode":"사전·정각"},{"id":"pm/2/moveRead","section":"오후","n":6,"block":"moveRead","start":54300,"end":54600,"title":"학생 인솔 후 문제열람실(401호) 이동","kind":"이동","staff":"학생 이동","src":"고사장 A~H","dest":"문제열람실","places":"고사장 A~H, 문제열람실","mode":"사전·정각"},{"id":"pm/2/readStart","section":"오후","n":6,"block":"readStart","start":54600,"end":59100,"title":"문제열람(개인과제 수행)","kind":"안내·알림","staff":"문제열람실","src":"","dest":"","places":"문제열람실","mode":"사전·5초·정각"},{"id":"pm/3/first","section":"오후","n":7,"block":"first","start":54600,"end":55500,"title":"07그룹 개인면접","kind":"면접","staff":"고사장","src":"","dest":"","places":"고사장 A~H","mode":"사전","codes":{"A":"03A-07","B":"03B-07","C":"03C-07","D":"03D-07","E":"03E-07","F":"03F-07","G":"03G-07","H":"03H-07"}},{"id":"pm/4/device","section":"오후","n":8,"block":"device","start":55200,"end":55500,"title":"전자기기 확인","kind":"안내·알림","staff":"면접 전·후 대기장, 스마트안경 탐지","src":"","dest":"","places":"면접 전·후 대기장","mode":"사전·정각"},{"id":"pm/3/firstKnock","section":"오후","n":7,"block":"firstKnock","start":55440,"end":55440,"title":"개인면접 노크","kind":"안내·알림","staff":"고사장","src":"","dest":"","places":"고사장 A~H","mode":"사전·5초·정각"},{"id":"pm/3/firstEnd","section":"오후","n":7,"block":"firstEnd","start":55500,"end":55500,"title":"개인면접 종료","kind":"안내·알림","staff":"고사장","src":"","dest":"","places":"고사장 A~H","mode":"사전·5초·정각"},{"id":"pm/4/moveEntry","section":"오후","n":8,"block":"moveEntry","start":55500,"end":55800,"title":"학생 인솔 후 고사장 이동","kind":"이동","staff":"학생 이동","src":"면접 전·후 대기장","dest":"고사장 A~H","places":"면접 전·후 대기장, 고사장 A~H","mode":"사전·정각"},{"id":"pm/3/moveRead","section":"오후","n":7,"block":"moveRead","start":55500,"end":55800,"title":"학생 인솔 후 문제열람실(401호) 이동","kind":"이동","staff":"학생 이동","src":"고사장 A~H","dest":"문제열람실","places":"고사장 A~H, 문제열람실","mode":"사전·정각"},{"id":"pm/3/readStart","section":"오후","n":7,"block":"readStart","start":55800,"end":60300,"title":"문제열람(개인과제 수행)","kind":"안내·알림","staff":"문제열람실","src":"","dest":"","places":"문제열람실","mode":"사전·5초·정각"},{"id":"pm/4/first","section":"오후","n":8,"block":"first","start":55800,"end":56700,"title":"08그룹 개인면접","kind":"면접","staff":"고사장","src":"","dest":"","places":"고사장 A~H","mode":"사전","codes":{"A":"03A-08","B":"03B-08","C":"03C-08","D":"03D-08","E":"03E-08","F":"03F-08","G":"03G-08","H":"03H-08"}},{"id":"pm/4/firstKnock","section":"오후","n":8,"block":"firstKnock","start":56640,"end":56640,"title":"개인면접 노크","kind":"안내·알림","staff":"고사장","src":"","dest":"","places":"고사장 A~H","mode":"사전·5초·정각"},{"id":"pm/4/firstEnd","section":"오후","n":8,"block":"firstEnd","start":56700,"end":56700,"title":"개인면접 종료","kind":"안내·알림","staff":"고사장","src":"","dest":"","places":"고사장 A~H","mode":"사전·5초·정각"},{"id":"pm/4/moveRead","section":"오후","n":8,"block":"moveRead","start":56700,"end":57000,"title":"학생 인솔 후 문제열람실(401호) 이동","kind":"이동","staff":"학생 이동","src":"고사장 A~H","dest":"문제열람실","places":"고사장 A~H, 문제열람실","mode":"사전·정각"},{"id":"pm/4/readStart","section":"오후","n":8,"block":"readStart","start":57000,"end":61500,"title":"문제열람(개인과제 수행)","kind":"안내·알림","staff":"문제열람실","src":"","dest":"","places":"문제열람실","mode":"사전·5초·정각"},{"id":"pm/fixed/break","section":"오후","n":0,"block":"break","start":57000,"end":58200,"title":"고사장 휴식","kind":"고정 일정","staff":"총괄, 고사장","src":"","dest":"","places":"고사장 A~H","mode":"알림 없음"},{"id":"pm/1/readWarn","section":"오후","n":5,"block":"readWarn","start":57720,"end":57720,"title":"문제열람(개인과제 수행) 종료 사전 안내","kind":"안내·알림","staff":"문제열람실","src":"","dest":"","places":"문제열람실","mode":"사전·5초·정각"},{"id":"pm/1/readEnd","section":"오후","n":5,"block":"readEnd","start":57900,"end":57900,"title":"문제열람(개인과제 수행) 종료","kind":"안내·알림","staff":"문제열람실","src":"","dest":"","places":"문제열람실","mode":"사전·5초·정각"},{"id":"pm/1/moveFinal","section":"오후","n":5,"block":"moveFinal","start":57900,"end":58200,"title":"학생 인솔 후 고사장 이동","kind":"이동","staff":"학생 이동","src":"문제열람실","dest":"고사장 A~H","places":"문제열람실, 고사장 A~H","mode":"사전·정각"},{"id":"pm/1/second","section":"오후","n":5,"block":"second","start":58200,"end":59220,"title":"05그룹 개인과제 면접","kind":"면접","staff":"고사장","src":"","dest":"","places":"고사장 A~H","mode":"사전","codes":{"A":"03H-05","B":"03A-05","C":"03B-05","D":"03C-05","E":"03D-05","F":"03E-05","G":"03F-05","H":"03G-05"}},{"id":"pm/2/readWarn","section":"오후","n":6,"block":"readWarn","start":58920,"end":58920,"title":"문제열람(개인과제 수행) 종료 사전 안내","kind":"안내·알림","staff":"문제열람실","src":"","dest":"","places":"문제열람실","mode":"사전·5초·정각"},{"id":"pm/2/readEnd","section":"오후","n":6,"block":"readEnd","start":59100,"end":59100,"title":"문제열람(개인과제 수행) 종료","kind":"안내·알림","staff":"문제열람실","src":"","dest":"","places":"문제열람실","mode":"사전·5초·정각"},{"id":"pm/2/moveFinal","section":"오후","n":6,"block":"moveFinal","start":59100,"end":59400,"title":"학생 인솔 후 고사장 이동","kind":"이동","staff":"학생 이동","src":"문제열람실","dest":"고사장 A~H","places":"문제열람실, 고사장 A~H","mode":"사전·정각"},{"id":"pm/1/secondKnock","section":"오후","n":5,"block":"secondKnock","start":59160,"end":59160,"title":"개인과제 면접 노크","kind":"안내·알림","staff":"고사장","src":"","dest":"","places":"고사장 A~H","mode":"사전·5초·정각"},{"id":"pm/1/secondEnd","section":"오후","n":5,"block":"secondEnd","start":59220,"end":59220,"title":"개인과제 면접 종료","kind":"안내·알림","staff":"고사장","src":"","dest":"","places":"고사장 A~H","mode":"사전·5초·정각"},{"id":"pm/1/moveBack","section":"오후","n":5,"block":"moveBack","start":59220,"end":59400,"title":"학생 인솔 후 면접 전·후 대기장(400호) 이동","kind":"이동","staff":"학생 이동","src":"고사장 A~H","dest":"면접 전·후 대기장","places":"고사장 A~H, 면접 전·후 대기장","mode":"사전·정각"},{"id":"pm/1/complete","section":"오후","n":5,"block":"complete","start":59400,"end":59400,"title":"면접 전·후 대기장 도착","kind":"안내·알림","staff":"면접 전·후 대기장, 총괄","src":"","dest":"","places":"면접 전·후 대기장","mode":"알림 없음"},{"id":"pm/2/second","section":"오후","n":6,"block":"second","start":59400,"end":60420,"title":"06그룹 개인과제 면접","kind":"면접","staff":"고사장","src":"","dest":"","places":"고사장 A~H","mode":"사전","codes":{"A":"03H-06","B":"03A-06","C":"03B-06","D":"03C-06","E":"03D-06","F":"03E-06","G":"03F-06","H":"03G-06"}},{"id":"pm/3/readWarn","section":"오후","n":7,"block":"readWarn","start":60120,"end":60120,"title":"문제열람(개인과제 수행) 종료 사전 안내","kind":"안내·알림","staff":"문제열람실","src":"","dest":"","places":"문제열람실","mode":"사전·5초·정각"},{"id":"pm/3/readEnd","section":"오후","n":7,"block":"readEnd","start":60300,"end":60300,"title":"문제열람(개인과제 수행) 종료","kind":"안내·알림","staff":"문제열람실","src":"","dest":"","places":"문제열람실","mode":"사전·5초·정각"},{"id":"pm/3/moveFinal","section":"오후","n":7,"block":"moveFinal","start":60300,"end":60600,"title":"학생 인솔 후 고사장 이동","kind":"이동","staff":"학생 이동","src":"문제열람실","dest":"고사장 A~H","places":"문제열람실, 고사장 A~H","mode":"사전·정각"},{"id":"pm/2/secondKnock","section":"오후","n":6,"block":"secondKnock","start":60360,"end":60360,"title":"개인과제 면접 노크","kind":"안내·알림","staff":"고사장","src":"","dest":"","places":"고사장 A~H","mode":"사전·5초·정각"},{"id":"pm/2/secondEnd","section":"오후","n":6,"block":"secondEnd","start":60420,"end":60420,"title":"개인과제 면접 종료","kind":"안내·알림","staff":"고사장","src":"","dest":"","places":"고사장 A~H","mode":"사전·5초·정각"},{"id":"pm/2/moveBack","section":"오후","n":6,"block":"moveBack","start":60420,"end":60600,"title":"학생 인솔 후 면접 전·후 대기장(400호) 이동","kind":"이동","staff":"학생 이동","src":"고사장 A~H","dest":"면접 전·후 대기장","places":"고사장 A~H, 면접 전·후 대기장","mode":"사전·정각"},{"id":"pm/2/complete","section":"오후","n":6,"block":"complete","start":60600,"end":60600,"title":"면접 전·후 대기장 도착","kind":"안내·알림","staff":"면접 전·후 대기장, 총괄","src":"","dest":"","places":"면접 전·후 대기장","mode":"알림 없음"},{"id":"pm/3/second","section":"오후","n":7,"block":"second","start":60600,"end":61620,"title":"07그룹 개인과제 면접","kind":"면접","staff":"고사장","src":"","dest":"","places":"고사장 A~H","mode":"사전","codes":{"A":"03H-07","B":"03A-07","C":"03B-07","D":"03C-07","E":"03D-07","F":"03E-07","G":"03F-07","H":"03G-07"}},{"id":"pm/4/readWarn","section":"오후","n":8,"block":"readWarn","start":61320,"end":61320,"title":"문제열람(개인과제 수행) 종료 사전 안내","kind":"안내·알림","staff":"문제열람실","src":"","dest":"","places":"문제열람실","mode":"사전·5초·정각"},{"id":"pm/4/readEnd","section":"오후","n":8,"block":"readEnd","start":61500,"end":61500,"title":"문제열람(개인과제 수행) 종료","kind":"안내·알림","staff":"문제열람실","src":"","dest":"","places":"문제열람실","mode":"사전·5초·정각"},{"id":"pm/4/moveFinal","section":"오후","n":8,"block":"moveFinal","start":61500,"end":61800,"title":"학생 인솔 후 고사장 이동","kind":"이동","staff":"학생 이동","src":"문제열람실","dest":"고사장 A~H","places":"문제열람실, 고사장 A~H","mode":"사전·정각"},{"id":"pm/3/secondKnock","section":"오후","n":7,"block":"secondKnock","start":61560,"end":61560,"title":"개인과제 면접 노크","kind":"안내·알림","staff":"고사장","src":"","dest":"","places":"고사장 A~H","mode":"사전·5초·정각"},{"id":"pm/3/secondEnd","section":"오후","n":7,"block":"secondEnd","start":61620,"end":61620,"title":"개인과제 면접 종료","kind":"안내·알림","staff":"고사장","src":"","dest":"","places":"고사장 A~H","mode":"사전·5초·정각"},{"id":"pm/3/moveBack","section":"오후","n":7,"block":"moveBack","start":61620,"end":61800,"title":"학생 인솔 후 면접 전·후 대기장(400호) 이동","kind":"이동","staff":"학생 이동","src":"고사장 A~H","dest":"면접 전·후 대기장","places":"고사장 A~H, 면접 전·후 대기장","mode":"사전·정각"},{"id":"pm/3/complete","section":"오후","n":7,"block":"complete","start":61800,"end":61800,"title":"면접 전·후 대기장 도착","kind":"안내·알림","staff":"면접 전·후 대기장, 총괄","src":"","dest":"","places":"면접 전·후 대기장","mode":"알림 없음"},{"id":"pm/4/second","section":"오후","n":8,"block":"second","start":61800,"end":62820,"title":"08그룹 개인과제 면접","kind":"면접","staff":"고사장","src":"","dest":"","places":"고사장 A~H","mode":"사전","codes":{"A":"03H-08","B":"03A-08","C":"03B-08","D":"03C-08","E":"03D-08","F":"03E-08","G":"03F-08","H":"03G-08"}},{"id":"pm/4/secondKnock","section":"오후","n":8,"block":"secondKnock","start":62760,"end":62760,"title":"개인과제 면접 노크","kind":"안내·알림","staff":"고사장","src":"","dest":"","places":"고사장 A~H","mode":"사전·5초·정각"},{"id":"pm/4/secondEnd","section":"오후","n":8,"block":"secondEnd","start":62820,"end":62820,"title":"개인과제 면접 종료","kind":"안내·알림","staff":"고사장","src":"","dest":"","places":"고사장 A~H","mode":"사전·5초·정각"},{"id":"pm/4/moveBack","section":"오후","n":8,"block":"moveBack","start":62820,"end":63000,"title":"학생 인솔 후 면접 전·후 대기장(400호) 이동","kind":"이동","staff":"학생 이동","src":"고사장 A~H","dest":"면접 전·후 대기장","places":"고사장 A~H, 면접 전·후 대기장","mode":"사전·정각"},{"id":"pm/4/complete","section":"오후","n":8,"block":"complete","start":63000,"end":63000,"title":"면접 전·후 대기장 도착","kind":"안내·알림","staff":"면접 전·후 대기장, 총괄","src":"","dest":"","places":"면접 전·후 대기장","mode":"알림 없음"}]}</script><script>const DATA=JSON.parse(document.getElementById('schedule').textContent);
+const events=DATA.events;
+const cohorts=Array.from({length:8},(_,i)=>i+1);
+const eventIndex=new Map(events.map(e=>[e.n+':'+e.block,e]));
+const lookup=(n,block)=>eventIndex.get(n+':'+block);
+const start=(n,block)=>lookup(n,block).start;
+const byId=new Map(events.map(e=>[e.id,e]));
+const amEntry=byId.get('am/fixed/entry'),pmEntry=byId.get('pm/fixed/entry'),lunch=byId.get('am/fixed/lunch');
+const openTime=Math.min(...events.map(e=>e.start)), closeTime=Math.max(...events.map(e=>e.end));
+const midnight=Date.parse(DATA.date+'T00:00:00+09:00');
+const timeOfDay=ms=>(ms-midnight)/1000;
+const statusAt=t=>t<openTime?'before':t>closeTime?'after':'during';
+const seatSeconds=30,doorSeconds=60,entranceSeconds=12;
+const stageBlocks=[['toFirst','moveEntry'],['first','first'],['toRead','moveRead'],['read','readStart'],['toSecond','moveFinal'],['second','second'],['back','moveBack'],['done','complete']];
+const movingPhases=new Set(['toFirst','toRead','toSecond','back']);
+const visibleCohorts=t=>t>=amEntry.start&&t<lunch.start?cohorts.slice(0,4):t>=pmEntry.start&&t<=closeTime?cohorts.slice(4):[];
+const groupName=n=>n?String(n).padStart(2,'0')+'그룹':'공통';
+const clockText=t=>[Math.floor(t/3600),Math.floor(t/60)%60,Math.floor(t)%60].map(v=>String(v).padStart(2,'0')).join(':');
+const hm=t=>clockText(t).slice(0,5);
+function buildAlarms(offsets){
+  const result=[];
+  for(const event of events){
+    if(event.mode==='알림 없음')continue;
+    const times=new Map();
+    // In a collision the exact countdown takes priority over a regular advance alert.
+    for(const seconds of offsets)times.set(event.start-seconds,'advance');
+    if(event.mode.includes('5초'))times.set(event.start-5,'countdown');
+    if(event.mode.includes('정각'))times.set(event.start,'onTime');
+    for(const [time,kind] of times)if(time>=openTime&&time<=closeTime)result.push({event,time,kind,end:Math.min(time+5,kind==='advance'?event.start:Infinity,kind==='countdown'?event.start:Infinity)});
+  }
+  return result.sort((a,b)=>a.time-b.time);
+}
+function liveAlerts(t,alarms){
+  if(statusAt(t)!=='during')return [];
+  const active=new Map();
+  for(const a of alarms){
+    if(a.time>t)break;
+    if(t<a.end&&(!active.has(a.event.id)||active.get(a.event.id).kind!=='countdown'))active.set(a.event.id,a);
+  }
+  return [...active.values()].sort((a,b)=>({onTime:0,countdown:1,advance:2}[a.kind]-{onTime:0,countdown:1,advance:2}[b.kind]));
+}
+function mapRoles(e){
+  const list=e.staff.split(', ').flatMap(s=>({
+    '학생 이동':['moveEntry','moveFinal'].includes(e.block)?['move4']:['move2','move3'],
+    '면접 전·후 대기장':['wait'],'문제열람실':['read'],'스마트안경 탐지':['screening'],'고사장':['hall'],'학생 인솔':['usher'],'총괄':['control']
+  })[s]||[]);
+  return [...list,'control'];
+}
+function dueEvents(t){return events.filter(e=>e.start<=t&&(e.end>e.start?t<e.end:t<e.start+1));}
+
+const clamp01=x=>Math.max(0,Math.min(1,x));
+const legs=new Map(cohorts.map(n=>[n,stageBlocks.map(([phase,block])=>({phase,e:lookup(n,block)}))]));
+function groupState(n,t){
+ const check=start(n,'device'),seatProgress=clamp01((t-check)/seatSeconds);
+ let phase=t<check?'inside':seatProgress<1?'seating':'wait';
+ let progress=0,arrivalProgress=0,enterProgress=0,readScreening=false,arrived=false,depositProgress=1;
+ for(const {phase:name,e} of legs.get(n)){
+   if(t<e.start)break;
+   phase=name;
+   arrived=!movingPhases.has(phase)&&t-e.start<5;
+   if(!movingPhases.has(phase)){
+     progress=0;arrivalProgress=1;enterProgress=1;readScreening=false;continue;
+   }
+   const staging=phase==='toFirst'||phase==='toRead';
+   const atDoor=e.end-(staging?doorSeconds:0);
+   progress=clamp01((t-e.start)/(atDoor-e.start));
+   arrivalProgress=staging?clamp01((t-atDoor)/doorSeconds):0;
+   readScreening=phase==='toRead'&&t>=atDoor&&t<e.end-entranceSeconds;
+   enterProgress=phase==='toRead'?clamp01((t-e.end+entranceSeconds)/entranceSeconds):0;
+   if(phase==='back'){
+
+     const walked=t-e.start;
+     depositProgress=clamp01(walked/.85);
+   }
+ }
+ return {n,phase,progress,arrivalProgress,enterProgress,readScreening,arrived,seatProgress,depositProgress,checking:t>=check&&t<start(n,'moveEntry')};
+}
+
+function renderMap(model) {
+  const host = document.getElementById('mapArt');
+  if (!host) return;
+  if (!host._interviewMap) host._interviewMap = createInterviewMap(host);
+  host._interviewMap(model);
+}
+
+function createInterviewMap(host) {
+  const colors = ['#127369', '#913f72', '#38679a', '#a45a26'];
+  const ink = '#243d41';
+  const roomNumbers = {A:301, D:302, B:305, E:308, C:310, F:201, G:204, H:207};
+  const pad = n => String(n).padStart(2, '0');
+  const poly = (pts, attrs) => '<polygon points="'+pts+'" '+attrs+'/>';
+  const line = (pts, attrs) => '<polyline points="'+pts+'" fill="none" '+attrs+'/>';
+  const textAt = (x,y,text,style) => '<text x="'+x+'" y="'+y+'" '+(style||'')+'>'+text+'</text>';
+
+  // A chair's feet and backrest are both visible in the oblique view.
+  function chair(x,y) {
+    return '<g transform="translate('+x+' '+y+')" data-seat="waiting">'+
+      '<path d="M-7 1v5m13-4v5m4-10v6" fill="none" stroke="#7a8785" stroke-width="1.7"/>'+
+      '<path d="M-10 -7h14l4 8H-6z" fill="#8da5a1" stroke="#688580" stroke-linejoin="round"/>'+
+      '<path d="M-10 -14H4l1 7H-9z" fill="#63877e" stroke="#52766e" stroke-linejoin="round"/>'+
+      '<path d="M-8 -12H2" stroke="#a7bfad" stroke-linecap="round"/></g>';
+  }
+
+  // Student figures are keyed by the original candidate code in each interview.
+  function figure(shirt,skin,hair,person) {
+    const seated=person==='seated'||person==='seatedStaff', staff=person==='staff'||person==='seatedStaff';
+    const feet=seated?'<path d="M-4 -7l2 5 4 1m1-6 4 4 4 1" fill="none" stroke="#385052" stroke-width="3.4" stroke-linecap="round"/>':
+      '<path d="M-3 -9l-1 7m7-7 1 7" fill="none" stroke="#3d4c53" stroke-width="3.3" stroke-linecap="round"/><path d="M-5 0h3m5 0h3" stroke="#273a41" stroke-width="2.6" stroke-linecap="round"/>';
+    return '<ellipse cx="0" cy=".4" rx="8" ry="2.4" fill="#536666" opacity=".19"/>'+feet+
+      '<path d="M-4 -18q4-2 8 0l2 9-3 2h-7l-2-2z" fill="'+shirt+'" stroke="#354c4a" stroke-width=".7"/>'+
+      '<path d="M-5 -16l-2 6m12-6 2 6" stroke="'+shirt+'" stroke-width="3.8" stroke-linecap="round"/>'+
+      '<circle cx="-7" cy="-9.8" r="1.6" fill="'+skin+'"/><circle cx="7" cy="-9.8" r="1.6" fill="'+skin+'"/>'+
+      '<path d="M-1 -19v2h3v-2" fill="'+skin+'"/><circle cx="0" cy="-23" r="5.1" fill="'+skin+'"/>'+
+      '<path d="M-5 -22q-1-7 5-7 6 .2 5 6l-2-2-6 1z" fill="'+hair+'"/>'+
+      (staff?'<path d="M-2.5 -17l2.5 4 2.5-4" fill="none" stroke="#e9d3a5" stroke-width="1"/><rect x="-1.6" y="-13.5" width="3.3" height="3.2" rx=".6" fill="#f4ede0"/>':'<path d="M-3 -14h6" stroke="white" stroke-width="1.2" opacity=".8"/>');
+  }
+
+  const markerDefs=colors.map((c,i)=>'<marker id="is-map-arrow-'+i+'" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="14" refX="11" refY="7" orient="auto"><path d="M0 1 12 7 0 13l3-6z" fill="'+c+'"/></marker>').join('');
+  const defs='<defs>'+markerDefs+
+    '<pattern id="is-floor-grid" width="22" height="13" patternUnits="userSpaceOnUse" patternTransform="matrix(1 0 .6 1 0 0)"><path d="M0 0H22M0 0V13" fill="none" stroke="#96aaa4" stroke-width=".8" opacity=".22"/></pattern>'+
+    '<g id="is-staff-person">'+figure('#42566b','#e9bd9b','#493d36','staff')+'</g>'+
+    '<g id="is-esc-seat">'+figure('#42566b','#e9bd9b','#493d36','seatedStaff')+'</g>'+
+    '<g id="is-wait-staff">'+figure('#637b68','#f2c9a8','#493d36','staff')+'</g>'+
+    '<g id="is-read-staff">'+figure('#548f85','#d6aa8f','#544641','staff')+'</g>'+
+    '<g id="is-screen-person">'+figure('#946740','#e6b99b','#3f4243','seatedStaff')+'</g>'+
+    colors.map((c,i)=>'<g id="is-student-'+i+'">'+figure(c,['#e6ba99','#efc8a3','#c9977d','#deb898'][i],'#514242','student')+'</g><g id="is-seat-'+i+'">'+figure(c,'#e8bc9c','#504441','seated')+'</g>').join('')+
+    '<g id="is-desk"><path d="m0 0 12 0 4 5H4z" fill="#c19c78"/><path d="M4 5h12v3H4z" fill="#b69272"/><path d="M4 8v3m10-3v3" stroke="#76807a" stroke-width="1.2"/></g></defs>';
+  const svgStyle='<style>.isMapSvg{width:100%;height:100%;display:block;font-family:inherit;overflow:visible}.isMapSvg text{font-family:inherit;fill:'+ink+';font-weight:650}.isMapSvg .is-room-number{font-size:25px;font-weight:850;letter-spacing:-1px}.isMapSvg .is-room-name{font-size:17px;font-weight:750;letter-spacing:-.6px}.isMapSvg .is-floor{font-size:26px;letter-spacing:-1.4px;fill:#35474b;font-weight:850}.isMapSvg .is-wall-label{font-size:15px;font-weight:750}.isMapSvg .is-s-note{font-size:13px;font-weight:650}.isMapSvg .is-route{stroke-linecap:round;stroke-linejoin:round}.isMapSvg .is-group-text{font-size:14px;fill:white;font-weight:850}.isMapSvg .is-pill{font-size:14px;font-weight:750;fill:#304846}.isMapSvg .is-alarm text{fill:#862a4a}.isMapSvg .is-alarm .labelFrame{stroke:#b04f6b;fill:#fff2f4;stroke-width:2}.isMapSvg .is-door-ring{display:none;stroke:#b14768;stroke-width:3;fill:none}.isMapSvg .is-door-on .is-door-ring{display:inline}.isMapSvg .is-room-on{stroke:#02675e!important;stroke-width:3!important}</style>';
+
+  function floorPill(x,y,n){
+    return '<g>'+textAt(x,y,n+'층','class="is-floor"')+'</g>';
+  }
+  function platform(x,y,w,depth,color){
+    const dx=depth*.53,dy=depth;
+    const a=x+','+y+' '+(x+w)+','+y+' '+(x+w+dx)+','+(y+dy)+' '+(x+dx)+','+(y+dy);
+    return poly(a,'fill="'+color+'" stroke="#9eafa8" stroke-width="1.4"')+
+      poly(a,'fill="url(#is-floor-grid)"')+
+      poly((x+dx)+','+(y+dy)+' '+(x+dx+w)+','+(y+dy)+' '+(x+dx+w)+','+(y+dy+7)+' '+(x+dx)+','+(y+dy+7),'fill="#bccbc3" stroke="#9aaba1"')+
+      poly(x+','+y+' '+(x+dx)+','+(y+dy)+' '+(x+dx)+','+(y+dy+7)+' '+x+','+(y+7),'fill="#c8d4cb" stroke="#a4b4a9"');
+  }
+
+  function plaque(x,y,title,width=90){
+    return '<g transform="translate('+x+' '+y+')"><rect class="labelFrame" width="'+width+'" height="23" rx="5.5" fill="#f8faf7" stroke="#b1c6bd"/>'+textAt(width/2,16,title,'text-anchor="middle" class="is-pill"')+'</g>';
+  }
+  function stairLanding(x,y,n){
+    let treads='';
+    for(let i=0;i<6;i++){
+      const xx=i*4.5,yy=-i*3.3;
+      treads+=poly(xx+','+yy+' '+(xx+22)+','+yy+' '+(xx+26)+','+(yy+5)+' '+(xx+4)+','+(yy+5),'fill="#dce5dd" stroke="#70867f" stroke-width="1"');
+    }
+    return '<g data-stairs="'+n+'" transform="translate('+x+' '+y+')">'+treads+
+      textAt(22,19,'계단','text-anchor="middle" style="font-size:13.5px;font-weight:780"')+'</g>';
+  }
+  function restroom(x,y,n){
+    const label=n===4?'남·여 화장실':n===3?'남자 화장실':'여자 화장실';
+    return '<g data-restroom="'+n+'" transform="translate('+x+' '+y+')">'+
+      '<rect width="110" height="27" rx="5" fill="#f6f5ee" stroke="#9bada3"/>'+
+      '<rect x="5" y="5" width="21" height="17" rx="3" fill="#52706a"/>'+
+      textAt(15.5,17.6,'WC','text-anchor="middle" style="font:700 10px Arial,sans-serif;fill:#fff"')+
+      textAt(32,18.8,label,'style="font-size:13.5px;font-weight:740"')+'</g>';
+  }
+
+  const floorY={3:247,2:356};
+  const roomX={A:145,D:222,B:299,E:376,C:453,F:174,G:302,H:430};
+  const floorOf=id=>/[A-E]/.test(id)?3:2;
+  const rooms=Object.keys(roomX);
+  const scheduled=DATA.events;
+  const assignments=new Map();
+  for(const e of scheduled.filter(e=>e.block==='first'||e.block==='second')){
+    const byCode=Object.entries(e.codes).sort((a,b)=>a[1].localeCompare(b[1]));
+    assignments.set(e.n+e.block,byCode.map(([room,code])=>({room,code,floor:floorOf(room)})));
+  }
+  const deposits=scheduled.filter(e=>e.block==='secondEnd');
+  const atBlock=new Map(scheduled.map(e=>[e.n+':'+e.block,e.start]));
+  const startAt=(n,block)=>atBlock.get(n+':'+block);
+  const looseSheet='<path d="M-4 0h8v10h-8z" fill="#fffdf1" stroke="#244d63" stroke-width="1.2"/><path d="M-2 3h4m-4 3h4" stroke="#4b6c86" stroke-width=".9"/>';
+  const xSeat=i=>149+i*40;
+  const roomSeat=room=>[roomX[room]+17,floorY[floorOf(room)]+46];
+  const roomQueue=room=>[roomX[room]+16,floorY[floorOf(room)]+65];
+  const readingQueue=i=>[265+i*22,151];
+  function collectionBin(id,x,y){
+    return '<g data-bin="'+id+'" transform="translate('+x+' '+y+')"><title>고사장 '+id+' 문제풀이용지 회수통</title>'+
+      '<path data-filled="" d="M-5 -8l10-2 1 10-10 1z" fill="#fff" stroke="#227764" stroke-width="1.3" style="display:none"/>'+
+      '<path d="M-8 -3l11-2 5 3-11 3zM-8 -3l2 9 11 1 3-9-11 3z" fill="#9eb6a8" stroke="#4c7062" stroke-width="1.2"/>'+
+      '<path d="M-3 -2l7-1" stroke="#37574a" stroke-width="1.6"/><g data-sheet-in-flight="" style="display:none">'+looseSheet+'</g></g>';
+  }
+  function lowerFloor(n){
+    const y=floorY[n];
+    const doors=rooms.filter(id=>floorOf(id)===n).map(id=>{
+      const x=roomX[id];
+      return '<g data-door="'+id+'"><path d="M'+x+' '+(y+25)+'h47l7 26h-48z" fill="#d2e1d8" stroke="#b7c9bd" stroke-width=".8"/>'+
+        '<path d="M'+(x+7)+' '+(y+51)+'h46" stroke="#91a99c" stroke-width="1.2"/><rect class="is-door-ring" x="'+(x-4)+'" y="'+(y-7)+'" width="56" height="34" rx="3"/>'+
+        '<rect data-door-body="" x="'+x+'" y="'+(y-4)+'" width="48" height="29" rx="3" fill="#d0ddda" stroke="#93a9a0"/>'+
+        textAt(x+17,y+10,id,'text-anchor="middle" style="font-size:16px;font-weight:850"')+
+        textAt(x+26,y+21,String(roomNumbers[id]),'text-anchor="middle" style="font-size:12px"')+
+        '<circle cx="'+(x+42)+'" cy="'+(y+11)+'" r="1.7" fill="#7d928a"/>'+collectionBin(id,x+43,y+40)+'</g>';
+    }).join('');
+    return floorPill(6,y+33,n)+platform(86,y+10,672,73,'#e3ebe5')+
+      poly('86,'+(y+10)+' 758,'+(y+10)+' 758,'+(y-10)+' 86,'+(y-10),'fill="#d1e0d8" stroke="#a5b6a9"')+
+      doors+stairLanding(88,y+58,n)+restroom(684,y+48,n)+
+      textAt(174,y+86,'고사장 '+(n===3?'A–E':'F–H'),'class="is-room-name"')+
+      '<g transform="translate(518 '+(y+77)+')"><path d="M-5 -7l12 -1-2 8h-8z" fill="#99b6a7" stroke="#4e7461"/>'+
+      textAt(13,0,'용지 회수통','style="font-size:11px;fill:#415e52"')+'</g>';
+  }
+  function upperFloor(){
+    const chairs=Array.from({length:8},(_,i)=>chair(xSeat(i),103)).join('');
+    return floorPill(6,83,4)+platform(74,39,675,173,'#e0eae2')+
+      poly('74,39 749,39 749,17 74,17','fill="#d5e1d6" stroke="#a2b5a6"')+
+      poly('76,38 673,38 694,72 97,72','fill="#e7e8d9" stroke="#b8c3b4"')+
+      poly('97,72 297,72 297,78 97,78','fill="#d1d4bb" stroke="#b7c0a6"')+
+      poly('341,72 694,72 694,78 341,78','fill="#d1d4bb" stroke="#b7c0a6"')+
+      '<path d="m300 72 -11-12q18-1 35 12" stroke="#889b87" stroke-width="1.2" fill="none"/>'+
+      textAt(111,60,'400호','class="is-room-number"')+textAt(191,59,'면접 전·후 대기장','class="is-room-name"')+
+      chairs+poly('122,165 656,165 677,203 142,203','fill="#cfe4da" stroke="#a5bfb0"')+
+      poly('122,165 300,165 300,159 120,159','fill="#bdd3c4" stroke="#aac0b1"')+
+      poly('350,165 656,165 656,159 349,159','fill="#bdd3c4" stroke="#aac0b1"')+
+      '<path d="M319 164h21l11 12" stroke="#688a7d" stroke-width="1.6" fill="none"/>'+
+      textAt(150,194,'401호','class="is-room-number"')+textAt(230,193,'문제열람실','class="is-room-name"')+
+      stairLanding(80,192,4)+restroom(692,178,4);
+  }
+  const roleInfo={
+    move4Branch:['학생이동','4층','#405867'],move4:['학생이동','4층','#405867'],move3:['학생이동','3층','#405867'],move2:['학생이동','2층','#405867'],
+    screenA:['스마트안경','탐지','#805738'],screenB:['스마트안경','탐지','#805738'],
+    hall3:['고사장','담당','#4c6660'],hall2:['고사장','담당','#4c6660'],
+    wait:['대기장','담당','#5a6a48'],read:['열람실','담당','#386a63']
+  };
+  const roleHome={move4Branch:[660,130],move4:[660,130],move3:[642,316],move2:[642,425],hall3:[548,276],hall2:[548,385],
+    screenA:[494,129],screenB:[557,145],wait:[723,66],read:[659,195]};
+  function employee(id){
+    const [upper,lower,color]=roleInfo[id],width=upper.length===5?47:40,w=width/2;
+    const title=upper==='학생이동'?'학생 이동 · '+lower:upper+' '+lower;
+    return '<g data-staff="'+id+'" aria-label="'+title+'"><title>'+title+'</title>'+
+      '<ellipse rx="11" ry="2.7" fill="#5c6861" opacity=".22"/><path data-legs="" d="M-4 -6l-1 5m9-5 1 5" fill="none" stroke="#3b4c50" stroke-linecap="round" stroke-width="4"/>'+
+      '<path d="M-3 -27v4h6v-4" fill="#d3a88b"/><circle cy="-31" r="5.4" fill="#edc4a6"/><path d="M-5 -31q-1-8 5-7 6 0 6 6l-2-1-6 .5z" fill="#4e433c"/>'+
+      '<path class="is-vest" d="M-'+(w-4)+' -25h'+(width-8)+'l4 4-2 15h-'+(width-4)+'l-2-15z" fill="'+color+'" stroke="#fffdf7" stroke-width="1.2"/>'+
+      textAt(0,-16.3,upper,'text-anchor="middle" style="fill:white;font-size:9.5px;font-weight:810"')+
+      textAt(0,-7.8,lower,'text-anchor="middle" style="fill:white;font-size:9px;font-weight:750"')+
+      '<g data-alert-marker="" transform="translate('+w+' -27)" style="display:none"><circle r="7" fill="#983459" stroke="white"/>'+
+      '<path d="M-3.7 2.1h7.4L2.5 0v-1.8a2.5 2.5 0 00-5 0V0zM-.7 4h1.4" fill="none" stroke="white" stroke-linecap="round" stroke-width="1.1"/></g></g>';
+  }
+  const svg='<svg class="isMapSvg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 846 456" role="img" aria-label="4층 400호 대기장과 401호 문제열람실, 3층 고사장 A–E, 2층 고사장 F–H. 왼쪽은 계단, 오른쪽 화장실은 4층 남·여, 3층 남자, 2층 여자.">'+svgStyle+defs+
+    '<g id="is-world">'+upperFloor()+lowerFloor(3)+lowerFloor(2)+'</g>'+
+    '<g data-route-layer=""></g><g data-handoff-layer=""></g><g data-actor-layer=""></g><g data-staff-layer="">'+Object.keys(roleInfo).map(employee).join('')+'</g><g data-bell-layer=""></g></svg>';
+  host.innerHTML=svg;
+  const root=host.querySelector('.isMapSvg'),routes=root.querySelector('[data-route-layer]'),handoffs=root.querySelector('[data-handoff-layer]'),actors=root.querySelector('[data-actor-layer]'),bells=root.querySelector('[data-bell-layer]');
+  const doors=[...root.querySelectorAll('[data-door]')],bins=[...root.querySelectorAll('[data-bin]')];
+  const staff=Object.fromEntries([...root.querySelectorAll('[data-staff]')].map(node=>[node.dataset.staff,{node,bell:node.querySelector('[data-alert-marker]'),legs:node.querySelector('[data-legs]')}]));
+  function set(node,k,v){v=String(v);if(node.getAttribute(k)!==v)node.setAttribute(k,v);}
+  function keep(node,m){if(node._lastMarkup!==m){node.innerHTML=m;node._lastMarkup=m;}}
+  function pos(node,x,y,scale=1){set(node,'transform','translate('+x.toFixed(2)+' '+y.toFixed(2)+')'+(scale===1?'':' scale('+scale+')'));}
+  const moving=new Set(['toFirst','toRead','toSecond','back']);
+  const descending=phase=>phase==='toFirst'||phase==='toSecond';
+  const clip=a=>Math.max(0,Math.min(1,a));
+  const mix=(a,b,p)=>[a[0]+(b[0]-a[0])*p,a[1]+(b[1]-a[1])*p];
+  const add=(p,x,y)=>[p[0]+x,p[1]+y];
+  function path(points){
+    const lengths=points.slice(1).map((p,i)=>Math.hypot(p[0]-points[i][0],p[1]-points[i][1]));
+    const total=lengths.reduce((a,b)=>a+b,0);
+    return {points,at(k){
+      let left=clip(k)*total;
+      for(let i=0;i<lengths.length;i++){
+        if(left<=lengths[i]||i===lengths.length-1)return mix(points[i],points[i+1],clip(left/lengths[i]));
+        left-=lengths[i];
+      }
+      return points[0];
+    }};
+  }
+  // A shared shaft and a single 4F guide keep the cohort together until the 3F landing.
+  function lanes(phase){
+    const down=descending(phase),fromWait=phase==='toFirst'||phase==='back';
+    const door=fromWait?[319,80]:[323,162];
+    const hallY=down?123:146,x=down?56:104,branchY=down?299:319;
+    const common=path([door,[295,hallY],[169,hallY],[118,hallY+8],[x,184],[x,branchY]]);
+    const three=path([[x,branchY],[145,branchY],[321,branchY]]);
+    const secondY=down?408:428;
+    const two=path([[x,branchY],[x,secondY-12],[145,secondY],[321,secondY]]);
+    function at(p,f){
+      let v=down?p:1-p;
+      return v<.54?common.at(v/.54):(f===3?three:two).at((v-.54)/.46);
+    }
+    return {at,points(f){const a=[...common.points,...(f===3?three:two).points.slice(1)];return down?a:a.reverse();}};
+  }
+  const ways=Object.fromEntries([...moving].map(phase=>[phase,lanes(phase)]));
+  function route(pts,n){
+    const val=pts.map(pair=>pair.join(',')).join(' '),c=colors[(n-1)%4];
+    return line(val,'class="is-route" stroke="#fffffb" stroke-width="5" stroke-dasharray="5 7"')+
+      line(val,'class="is-route" stroke="'+c+'" stroke-width="2.5" stroke-dasharray="5 7" marker-end="url(#is-map-arrow-'+((n-1)%4)+')"');
+  }
+  function ring(x,y){
+    return '<g transform="translate('+x+' '+y+')" data-handoff=""><ellipse rx="17" ry="6" fill="#e7fff0" stroke="#19765e" stroke-width="2"/><ellipse rx="21" ry="9" fill="none" stroke="#70a690"/><circle cx="15" cy="-8" r="6.5" fill="white" stroke="#19765e"/><path d="m11.8 -8 2.3 2.4 4.6-5" fill="none" stroke="#19765e" stroke-width="1.6"/></g>';
+  }
+  function student(n,i,code){
+    return '<g data-student="'+code+'"><title>'+code+'</title><use data-person="" href="#is-student-'+((n-1)%4)+'"/>'+
+      '<g data-paper="" style="display:none" transform="translate(7 -13) rotate(13)"><path d="M0 0h9v12H0z" fill="#fffdf1" stroke="#244d63" stroke-width="1.25"/><path d="M2 3h5m-5 3h5m-5 2.8h3" fill="none" stroke="#4b6c86" stroke-width=".85"/></g></g>';
+  }
+  function badge(n){
+    return '<g data-badge=""><rect x="-26" y="-12" width="52" height="15" rx="5" fill="'+colors[(n-1)%4]+'" stroke="white" stroke-width="1"/><text text-anchor="middle" y="-.4" style="fill:white;font-size:10px;font-weight:800"></text></g>';
+  }
+  let people=new Map(),groupKey='';
+  function refreshGroups(groups){
+    const key=groups.map(g=>g.n).join();
+    if(key===groupKey)return;
+    groupKey=key;
+    actors.innerHTML=groups.map(({n})=>'<g data-group="'+n+'">'+assignments.get(n+'first').map(({code},i)=>student(n,i,code)).join('')+badge(n)+badge(n)+'</g>').join('');
+    people=new Map([...actors.children].map(node=>[Number(node.dataset.group),{
+      node,students:[...node.querySelectorAll('[data-student]')].map(el=>({el,figure:el.querySelector('[data-person]'),paper:el.querySelector('[data-paper]')})),
+      badges:[...node.querySelectorAll('[data-badge]')].map(el=>({el,text:el.querySelector('text')}))
+    }]));
+  }
+  function showBadge(b,label,pt,w=49){
+    b.el.style.display=label?'':'none';if(!label)return;
+    if(b.text.textContent!==label)b.text.textContent=label;
+    const rect=b.el.firstElementChild;set(rect,'width',w);set(rect,'x',-w/2);
+    pos(b.el,...pt);
+  }
+  const indoorLeft=367, indoorWidth=76;
+  function indoor(n,i,read){
+    const left=indoorLeft+((n-1)%4)*indoorWidth,base=read?183:49;
+    return [left+(i%4)*13,base+Math.floor(i/4)*11.5];
+  }
+  const chairPt=i=>[xSeat(i),103];
+  const waitDoor=[319,81];
+  function approaching(n,i,p){
+    const v=clip((p-(i%4)*.025)/.91);
+    return path([indoor(n,i,false),waitDoor,[xSeat(i)+6,120],chairPt(i)]).at(v);
+  }
+  function staffKey(id){if(id==='move4Branch')return 'move4';return id.startsWith('screen')?'screening':id.startsWith('hall')?'hall':id;}
+  function tri(t){const fraction=(t%1+1)%1;return 1-Math.abs(2*fraction-1);}
+  function guideGather(phase,floor){
+    if(floor===4)return phase==='toFirst'?[480,115]:[597,171];
+    return [493,floorY[floor]+55];
+  }
+  function guideDelivery(phase,floor){
+    if(floor===4)return [515,floorY[2]+66];
+    if(phase==='toRead')return floor===3?[214,151]:[577,157];
+    return floor===3?[475,96]:[554,100];
+  }
+  function layoutGroup(g,m,positions){
+    const n=g.n,phase=g.phase,p=clip(g.progress||0),walk=moving.has(phase),down=descending(phase);
+    const dest=assignments.get(n+(['second','toSecond','back'].includes(phase)?'second':'first'));
+    const group=people.get(n);
+    set(group.node,'data-phase',phase);
+    const isRead=phase==='read',isBack=phase==='back';
+    const carries=phase==='toSecond'||phase==='second';
+    const pace=clip((p-.12)/.76);
+    const commonRatio=down?pace:1-pace;
+    const branchAmount=clip((commonRatio-.54)/.12);
+    const shared=walk&&commonRatio<=.54;
+    const stoppedAtDoor=walk&&p>=1&&(phase==='toRead'||phase==='toFirst');
+    const entering=clip(g.enterProgress||0);
+    for(let i=0;i<8;i++){
+      const s=group.students[i],assignment=dest[i],floor=assignment.floor;
+      let pt,f=4,scale=.73,seated=false;
+      if(walk){
+        const start4=phase==='toFirst'?chairPt(i):indoor(n,i,phase==='toSecond'||phase==='toRead');
+        const end4=isBack?indoor(n,i,false):readingQueue(i);
+        const front=ways[phase].at(pace,floor);
+        const wing=dest.slice(0,i).filter(v=>v.floor===floor).length;
+        const packed=[(i%4-1.5)*14.5,(Math.floor(i/4)-.5)*14];
+        const split=[(wing%3-1)*16,(Math.floor(wing/3)-.5)*14];
+        const offset=mix(packed,split,branchAmount);
+        const formation=add(front,...offset);
+        const target=down?(phase==='toFirst'?roomQueue(assignment.room):roomSeat(assignment.room)):end4;
+        if(p<.12)pt=mix(down?start4:roomSeat(assignment.room),formation,p/.12);
+        else if(p>.88)pt=mix(formation,target,(p-.88)/.12);
+        else pt=formation;
+        f=shared?4:floor;scale=.73;
+        if(stoppedAtDoor&&phase==='toRead'&&entering>0){
+          const each=clip((entering-i*.035)/.755);
+          pt=path([end4,[325,166],indoor(n,i,true)]).at(each);
+          scale=.73-.27*each;seated=each>=1;
+        }
+      }else if(phase==='first'||phase==='second'){
+        pt=roomSeat(assignment.room);f=floor;scale=.69;
+      }else if(phase==='wait'||phase==='seating'){
+        const arrived=phase==='wait'||g.seatProgress>=.99;
+        pt=arrived?chairPt(i):approaching(n,i,g.seatProgress||0);seated=arrived;scale=arrived?.78:.46+.32*clip(g.seatProgress||0);
+      }else{
+        pt=indoor(n,i,isRead);scale=.46;seated=isRead;
+      }
+      set(s.figure,'href','#is-'+(seated?'seat-':'student-')+((n-1)%4));
+      s.paper.style.display=carries?'':'none';
+      set(s.el,'data-floor',f);
+      set(s.el,'data-room',walk?(p>=1&&down&&phase!=='toFirst'?assignment.room:''):phase==='first'||phase==='second'?assignment.room:'');
+      set(s.el,'data-at-door',stoppedAtDoor?(phase==='toFirst'?assignment.room:entering===0?'401':''):'');
+      pos(s.el,pt[0],pt[1],scale);
+    }
+    const label=pad(n)+'그룹',b=group.badges;
+    if(walk){
+      const way=ways[phase],p3=way.at(pace,3),p2=way.at(pace,2);
+      // Stand beside the cohort while gathering and at the receiving door.
+      // During the movement the badge and the person use the very same point.
+      const staffAt=(id,travel,from,to)=>{
+        if(p<.12)positions[id]=mix(from,travel,p/.12);
+        else if(p>.88)positions[id]=mix(travel,to,(p-.88)/.12);
+        else positions[id]=travel;
+      };
+      if(down){
+        staffAt('move4',add(p2,37,-2),guideGather(phase,4),guideDelivery(phase,4));
+        if(!shared){
+          staffAt('move4Branch',add(p3,37,-2),guideGather(phase,4),[515,floorY[3]+66]);
+          positions.showBranch=clip((commonRatio-.54)/.05);
+        }
+      }else{
+        staffAt('move3',add(p3,42,-7),guideGather(phase,3),guideDelivery(phase,3));
+        staffAt('move2',add(p2,35-75*(1-branchAmount),-3+12*(1-branchAmount)),guideGather(phase,2),guideDelivery(phase,2));
+      }
+      const badgeAt=pt=>[Math.max(45,pt[0]-44),pt[1]<116?pt[1]+34:pt[1]-25];
+      if(stoppedAtDoor){
+        if(phase==='toRead'){
+          const status=entering>=1?'열람실 입실':entering>0?'입실 중':g.readScreening?'재탐지':'문 앞 대기';
+          showBadge(b[0],label+' · '+status,entering>=1?[indoorLeft+((n-1)%4)*indoorWidth+20,204]:[484,154],102);showBadge(b[1],'');
+        }else{
+          for(const [j,f] of [3,2].entries())showBadge(b[j],label+' · 문 앞 '+(f===3?'5명':'3명'),[408,floorY[f]+79],102);
+        }
+      }else if(shared){
+        showBadge(b[0],label+' · 8명',badgeAt(p3),64);showBadge(b[1],'');
+      }else{
+        showBadge(b[0],label+' · 5명',badgeAt(p3),64);
+        showBadge(b[1],label+' · 3명',badgeAt(p2),64);
+      }
+    }else if(phase==='first'||phase==='second'){
+      showBadge(b[0],label+' · 5명',[397, floorY[3]+72],64);showBadge(b[1],label+' · 3명',[397,floorY[2]+72],64);
+    }else if(phase==='seating'||phase==='wait'){
+      showBadge(b[0],label+' · 8명',[484,102],65);showBadge(b[1],'');
+    }else{
+      showBadge(b[0],label,[indoorLeft+((n-1)%4)*indoorWidth+20,isRead?204:71],44);showBadge(b[1],'');
+    }
+  }
+  let lastStructure='';
+  return function update(m){
+    const groups=(m.groups||[]).filter(g=>g.n>=1&&g.n<=8),roles=new Set(m.roles||[]);
+    refreshGroups(groups);
+    const positions=Object.fromEntries(Object.keys(roleHome).map(id=>[id,roleHome[id].slice()]));
+    const readCheck=groups.find(g=>g.phase==='toRead'&&g.readScreening);
+    const approachRead=groups.find(g=>g.phase==='toRead'&&g.progress>.80);
+    const waitCheck=groups.find(g=>g.checking&&(g.phase==='seating'||g.phase==='wait'));
+    const checker=readCheck||waitCheck;
+    const busy=groups.some(g=>['wait','seating','toFirst'].includes(g.phase));
+    const chairsForStaff={screenA:1,screenB:4,move4:7};
+    if(!busy)for(const [id,i] of Object.entries(chairsForStaff))positions[id]=[xSeat(i),108];
+    // The duty point is reached just before departure. After handoff the
+    // returning employee stays visible, then dissolves back at the duty point.
+    const returnAlpha={};
+    for(const g of groups){
+      const next=g.phase==='wait'?['toFirst','moveEntry']:g.phase==='first'?['toRead','moveRead']:
+        g.phase==='read'?['toSecond','moveFinal']:g.phase==='second'?['back','moveBack']:null;
+      if(next){
+        const readiness=clip(1-(startAt(g.n,next[1])-m.time)/24);
+        if(readiness>0)for(const floor of descending(next[0])?[4]:[3,2]){
+          const id='move'+floor;positions[id]=mix(positions[id],guideGather(next[0],floor),readiness);
+        }
+      }
+      const prior=g.phase==='first'?['toFirst','first']:g.phase==='read'?['toRead','readStart']:
+        g.phase==='second'?['toSecond','second']:g.phase==='done'?['back','complete']:null;
+      if(prior){
+        const passed=m.time-startAt(g.n,prior[1]);
+        if(passed>=0&&passed<24){
+          for(const floor of descending(prior[0])?[4]:[3,2]){
+            const id='move'+floor;
+            if(passed<16)positions[id]=guideDelivery(prior[0],floor);
+            returnAlpha[id]=passed<8?1:Math.min(1,Math.abs(passed-16)/8);
+          }
+        }
+      }
+    }
+    const screenFront={screenA:[257,174],screenB:[420,174]};
+    const scanAtWait=(id,age)=>id==='screenA'?[149+113*tri(age/80),137]:[312+118*tri(age/80+.5),134];
+    const recentlyLeft=groups.find(g=>g.phase==='toFirst'&&g.progress<.14);
+    const newlyRead=groups.find(g=>g.phase==='read'&&m.time-startAt(g.n,'readStart')<18);
+    for(const id of ['screenA','screenB']){
+      if(readCheck){
+        const scan=clip((readCheck.arrivalProgress||0)/.8);
+        const sweep=tri(scan*2);
+        positions[id]=add(screenFront[id],(id==='screenA'?70:-73)*sweep,0);
+      }else if(waitCheck){
+        const age=m.time-startAt(waitCheck.n,'device');
+        const duty=clip(age/8),chair=[xSeat(chairsForStaff[id]),108];
+        positions[id]=mix(chair,scanAtWait(id,age),duty);
+      }else if(approachRead){
+        const receive=clip((approachRead.progress-.80)/.20);
+        positions[id]=mix(positions[id],screenFront[id],receive);
+      }else if(recentlyLeft){
+        const total=startAt(recentlyLeft.n,'moveEntry')-startAt(recentlyLeft.n,'device');
+        positions[id]=mix(scanAtWait(id,total),positions[id],clip(recentlyLeft.progress/.14));
+      }else if(newlyRead){
+        const back=clip((m.time-startAt(newlyRead.n,'readStart'))/18);
+        positions[id]=mix(screenFront[id],positions[id],back);
+      }
+    }
+    for(const g of groups)layoutGroup(g,m,positions);
+    const working=new Set(groups.filter(g=>moving.has(g.phase)).flatMap(g=>descending(g.phase)?['move4']:['move3','move2']));
+    for(const [id,s] of Object.entries(staff)){
+      if(id==='move4Branch'){
+        s.node.style.display=positions.showBranch?'':'none';
+        if(!positions.showBranch)continue;
+      }
+      pos(s.node,...positions[id],1.24);s.bell.style.display=roles.has(staffKey(id))?'':'none';
+      const atDuty=positions[id][0]===xSeat(chairsForStaff[id])&&positions[id][1]===108;
+      const seated=atDuty&&!working.has(id)&&!checker;
+      set(s.node,'opacity',id==='move4Branch'?positions.showBranch:working.has(id)?1:(returnAlpha[id]??1));
+      set(s.legs,'d',seated?'M-5 -7l3 5 5 1m1-6 4 4 4 1':'M-4 -6l-1 5m9-5 1 5');
+      set(s.node,'data-action',id.startsWith('screen')&&checker?'inspect':(working.has(id)||id==='move4Branch')?'escort':seated?'seated':'station');
+      set(s.node,'data-inspection-place',id.startsWith('screen')&&checker?(readCheck?'401':'400'):'');
+    }
+    const handIn=groups.find(g=>g.phase==='back');
+    const depositedAt=handIn?deposits.find(e=>e.n===handIn.n).start:null;
+    const amount=handIn?clip(handIn.depositProgress??(m.time-depositedAt)/1.3):1;
+    const flying=!!handIn&&amount<1;
+    const filled=deposits.some(e=>groups.some(g=>g.n===e.n)&&m.time>=e.start&&(!handIn||e.n!==handIn.n||amount>=1));
+    for(const bin of bins){
+      const sheet=bin.querySelector('[data-sheet-in-flight]');
+      sheet.style.display=flying?'':'none';
+      if(flying){
+        // The sheet leaves the student's hand and follows a short arc into the slot.
+        const x=-21*(1-amount),y=-3-5*amount-10*Math.sin(Math.PI*amount);
+        set(sheet,'transform','translate('+x.toFixed(2)+' '+y.toFixed(2)+') rotate('+Math.round(10*(1-amount))+') scale(.83)');
+      }
+    }
+    const depositing=deposits.some(e=>m.time>=e.start&&m.time<e.start+20&&groups.some(g=>g.n===e.n));
+    const structure=[groupKey,groups.map(g=>g.phase+g.arrived+(g.progress>=1)).join(),[...roles].sort().join(),(m.highlightRooms||[]).join(),filled,depositing].join(':');
+    if(lastStructure!==structure){
+      let paths='',rings='';
+      for(const g of groups){
+        if(moving.has(g.phase)&&g.progress<1)for(const floor of [3,2])paths+=route(ways[g.phase].points(floor),g.n);
+        if(g.arrived){
+          if(g.phase==='done')rings+=ring(320,80);
+          else if(g.phase==='read')rings+=ring(324,164);
+          else if(g.phase==='first'||g.phase==='second')for(const floor of [3,2])rings+=ring(322,floorY[floor]+52);
+        }
+      }
+      keep(routes,paths);keep(handoffs,rings);
+      for(const door of doors){
+        door.classList.toggle('is-door-on',roles.has('hall'));
+        door.querySelector('[data-door-body]').classList.toggle('is-room-on',(m.highlightRooms||[]).includes(door.dataset.door));
+      }
+      for(const bin of bins){
+        bin.querySelector('[data-filled]').style.display=filled?'':'none';
+        set(bin,'data-collecting',depositing?'true':'false');
+        if(depositing)bin.setAttribute('stroke','#00705a');else bin.removeAttribute('stroke');
+      }
+      keep(bells,(roles.has('control')?plaque(718,12,'총괄도 확인',100):'')+(depositing?plaque(508,208,'문제풀이용지 회수',143):''));
+      lastStructure=structure;
+    }
+    if(groups.some(g=>moving.has(g.phase)))set(routes,'stroke-dashoffset',(-((m.motion||0)*12 % 12)).toFixed(2));
+  };
+}
+
+
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+function html(el,markup){if(el._markup!==markup){el.innerHTML=markup;el._markup=markup;}}
+function put(id,s){const el=$(id);if(el.textContent!==s)el.textContent=s;}
+const fullClock=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Seoul',hourCycle:'h23',hour:'2-digit',minute:'2-digit',second:'2-digit'});
+const fullDate=new Intl.DateTimeFormat('ko-KR',{timeZone:'Asia/Seoul',month:'long',day:'numeric',weekday:'short'});
+const prefKey='postech.chem.live.20261128.v1';
+function validOffsets(list){return Array.isArray(list)&&list.length<=5&&list.every(x=>Number.isSafeInteger(x)&&x>0&&x<86400)&&new Set(list).size===list.length;}
+let saved={};try{saved=JSON.parse(localStorage.getItem(prefKey)||'{}')||{};}catch{}
+let offsets=validOffsets(saved.offsets)?saved.offsets:[90];
+let vibration=saved.vibration===true,alarms=buildAlarms(offsets),lastSecond=null,lastPulse=null;
+function savePrefs(){try{localStorage.setItem(prefKey,JSON.stringify({offsets,vibration}));}catch{}}
+const supported=typeof navigator.vibrate==='function';
+function requestVibration(ms){try{return supported&&!document.hidden&&navigator.vibrate(ms);}catch{return false;}}
+$('vib').checked=vibration&&supported;$('vib').disabled=!supported;$('testVib').disabled=!supported;
+put('vibNote',supported?'진동 테스트를 눌러 휴대전화의 반응을 직접 확인하세요.':'이 브라우저는 웹 진동을 지원하지 않습니다. 알림을 화면으로 표시합니다.');
+$('vib').onchange=()=>{vibration=$('vib').checked;savePrefs();if(!vibration)requestVibration(0);};
+$('testVib').onclick=()=>{const accepted=requestVibration(180);if(accepted){vibration=true;$('vib').checked=true;savePrefs();}put('vibNote',accepted?'진동을 요청했습니다. 실제 진동이 느껴지는지 확인하세요. 진동 사용이 켜졌습니다.':'진동 요청이 처리되지 않았습니다. 화면 알림은 계속 표시됩니다.');};
+$('offsets').value=offsets.join(', ');
+$('save').onclick=()=>{const raw=$('offsets').value.trim();const nums=raw?raw.split(',').map(v=>/^\d+$/.test(v.trim())?Number(v):NaN):[];if(!validOffsets(nums)){put('offsetResult','1~86,399 사이의 정수 초를 중복 없이 최대 5개 입력하세요.');return;}offsets=nums;alarms=buildAlarms(offsets);savePrefs();put('offsetResult',nums.length?'사전 알림 시점을 적용했습니다.':'사전 알림을 껐습니다. 지정된 5초·정각 알림은 계속 표시됩니다.');refresh(true);};
+const phases={inside:'대기장',seating:'복도 착석',wait:'전자기기 확인',toFirst:'고사장 이동',first:'개인면접',toRead:'문제열람실 이동',read:'문제열람',toSecond:'고사장 이동',second:'개인과제 면접',back:'대기장 복귀',done:'대기장 도착'};
+function remaining(s){s=Math.max(0,Math.ceil(s));if(s>=86400)return Math.floor(s/86400)+'일 '+Math.floor(s%86400/3600)+'시간';if(s>=3600)return Math.floor(s/3600)+'시간 '+Math.floor(s%3600/60)+'분';return (s>=60?Math.floor(s/60)+'분 ':'')+(s%60)+'초';}
+const routeInfo=e=>e.src&&e.dest?e.src+' → '+e.dest:'';
+const titleOf=e=>e.n&&!e.title.startsWith(groupName(e.n))?groupName(e.n)+' '+e.title:e.title;
+function staffOf(e){if(e.staff==='학생 이동')return '학생 이동 · '+(['moveEntry','moveFinal'].includes(e.block)?'4층':'2층·3층');return e.staff;}
+function currentAlertRow(a){
+ const e=a.event,countdown=a.kind==='countdown';
+ const timing=countdown?'<span data-countdown="'+e.start+'">5</span>초 전':
+   a.kind==='onTime'?'정각':(e.start-a.time)+'초 전';
+ const title=e.block==='readEnd'?groupName(e.n)+' 문제열람 종료':titleOf(e);
+ return '<div class="active-alert '+a.kind+'"><span class="alert-timing">'+timing+'</span><div><strong>'+
+   esc(title)+(a.kind==='advance'?' 예정':'')+'</strong><small>'+esc(staffOf(e))+' · 기준 <time>'+
+   clockText(e.start)+'</time></small></div></div>';
+}
+function drawAlerts(active,t){
+ const box=$('alerts');
+ const idle=t<openTime?'현재 알림 없음 · 08:50 운영 시작':t>closeTime?'오늘의 면접 운영이 종료되었습니다.':'현재 알림 없음';
+ html(box,active.length?active.map(currentAlertRow).join(''):'<p class="alert-idle">'+idle+'</p>');
+ for(const node of box.querySelectorAll('[data-countdown]')){
+   const seconds=String(Number(node.dataset.countdown)-t);
+   if(node.textContent!==seconds)node.textContent=seconds;
+ }
+ const next=alarms.filter(a=>a.time>t);const times=[...new Set(next.map(a=>a.time))].slice(0,2);
+ html($('next'),times.length?times.map(time=>'<div class="upitem"><div class="smallrow"><time>'+clockText(time)+'</time><em>'+remaining(time-t)+' 후</em></div>'+next.filter(a=>a.time===time).map(a=>'<b>'+esc(titleOf(a.event))+'</b><small>'+esc(a.kind==='countdown'?'5초 전 카운트다운':a.kind==='onTime'?'정각 알림':(a.event.start-time)+'초 전 안내')+'</small>').join('')+'</div>').join(''):'<div class="empty">남은 알림이 없습니다.</div>');
+}
+function transit(t){
+ const lead=byId.get('am/fixed/toChem'),leaving=t>=lunch.start&&t<lunch.end;
+ const walking=t>=lead.start&&t<lead.end,box=$('transit');
+ box.hidden=!walking&&!leaving;
+ if(box.hidden)return;
+ box.classList.toggle('static',leaving);
+ html(box,walking?'<strong>강당</strong><i aria-hidden="true"></i><strong>화학관</strong><small>오전조 인솔 중</small>':'<strong>400호</strong><i aria-hidden="true"></i><strong>그룹면접장</strong><small>오전조 12:30 출발</small>');
+}
+function currentJobs(rows,t){
+ const ended=t>=closeTime;
+ put('currentCount',ended?'종료':rows.length+'건');
+ html($('current'),rows.length?rows.map(e=>'<div class="job"><small>'+hm(e.start)+(e.end===e.start?'':'–'+hm(e.end))+' · '+esc(staffOf(e))+'</small><strong>'+esc(titleOf(e))+'</strong></div>').join(''):'<span>'+(ended?'08그룹 400호 도착 · 17:30 운영 종료':t<openTime?'첫 업무는 08:50 강당에서 화학관으로 인솔입니다.':'다음 업무를 기다리고 있습니다.')+'</span>');
+}
+function floorNote(groups,t){
+ if(t<openTime)return '08:50 강당에서 화학관으로 인솔을 시작합니다.';
+ if(t>closeTime)return '17:30 마지막 08그룹이 면접 전·후 대기장(400호)에 도착했습니다.';
+ if(t<amEntry.start)return '학생 인솔 담당이 오전조를 강당에서 화학관으로 안내합니다. 09:05에 400호 입실을 시작합니다.';
+ if(t>=lunch.start&&t<pmEntry.start)return '12:30 오전조 전원이 400호를 떠나 그룹면접장으로 이동합니다. 400호는 오후조 입실을 기다립니다.';
+ if(t>=pmEntry.start&&t<pmEntry.end)return '오후조가 400호에 입실합니다. 오전조는 그룹면접장 이동 및 점심 일정 중입니다.';
+ const descriptions=groups.filter(g=>g.phase!=='inside').map(g=>groupName(g.n)+' '+phases[g.phase]+(g.readScreening?' · 스마트안경 재확인':''));
+ return descriptions.join('  /  ')||(t<start(1,'device')?'오전조가 400호에서 개인면접 순서를 기다립니다.':'오후조가 400호에서 개인면접 순서를 기다립니다.');
+}
+function renderList(){
+ const filter=$('session').value;
+ $('list').innerHTML=events.filter(e=>filter==='전체'||e.section===filter).map(e=>'<li data-row="'+esc(e.id)+'"><time>'+clockText(e.start)+(e.end!==e.start?'–'+hm(e.end):'')+'</time>　'+esc(titleOf(e))+'<small>'+esc(staffOf(e))+(routeInfo(e)?' · '+esc(routeInfo(e)):'')+' · '+esc(e.mode)+'</small>'+(e.codes?'<details class="roomcodes"><summary>고사장별 수험생 코드</summary>'+Object.entries(e.codes).map(([room,code])=>esc(room+' '+code)).join(' · ')+'</details>':'')+'</li>').join('');
+ listNodes=[...$('list').children];markList(Math.floor(timeOfDay(Date.now())));
+}
+let listNodes=[];
+function markList(t){const ids=new Set(dueEvents(t).map(e=>e.id));for(const li of listNodes)li.classList.toggle('now',ids.has(li.dataset.row));}
+$('session').onchange=renderList;
+$('locate').onclick=()=>{const t=Math.floor(timeOfDay(Date.now()));$('session').value='전체';renderList();const active=dueEvents(t);const row=active.at(-1)||events.find(e=>e.start>=t)||events.at(-1);const li=listNodes.find(l=>l.dataset.row===row.id);if(li)$('list').scrollTop+=li.getBoundingClientRect().top-$('list').getBoundingClientRect().top;};
+let active=[],groups=[];
+function refresh(force=false){
+ if(document.hidden)return;
+ const now=Date.now(),real=timeOfDay(now),t=Math.floor(real);
+ if(!force&&lastSecond===t&&!groups.some(g=>movingPhases.has(g.phase)||g.phase==='seating'||g.checking))return;
+ if(force||lastSecond!==t){
+   const prev=lastSecond;lastSecond=t;active=liveAlerts(t,alarms);
+   put('clock',fullClock.format(now));put('clockdate',fullDate.format(now));
+   put('state',t<openTime?'시작 전':t>=closeTime?'운영 종료':t<lunch.start?'오전 운영':t<pmEntry.start?'오전조 이동': '오후 운영');
+   const ns=visibleCohorts(t);
+   put('mapScope',ns.length?groupName(ns[0]).slice(0,2)+'–'+groupName(ns.at(-1)):t<amEntry.start?'오전 입실 전':t<pmEntry.start?'조 교대':'운영 종료');
+   transit(t);drawAlerts(active,t);currentJobs(dueEvents(t),t);markList(t);
+   if(!force&&prev!==null&&t>=prev&&t-prev<=2&&vibration&&lastPulse!==t){
+     const pulse=active.some(a=>a.kind==='onTime'&&t===a.time)?350:active.some(a=>a.kind==='countdown')?55:active.some(a=>a.kind==='advance'&&t===a.time)?120:0;
+     if(pulse){requestVibration(pulse);lastPulse=t;}
+   }
+ }
+ groups=visibleCohorts(t).map(n=>groupState(n,real));
+ renderMap({time:real,motion:real,groups,roles:[...new Set(active.flatMap(a=>mapRoles(a.event))) ]});
+ put('mapNote',floorNote(groups,t));
+}
+renderList();refresh(true);
+let timer;
+function resume(){clearInterval(timer);lastSecond=null;if(document.hidden)return;refresh(true);timer=setInterval(refresh,150);}
+document.addEventListener('visibilitychange',resume);
+window.addEventListener('pagehide',()=>{clearInterval(timer);lastSecond=null;});
+window.addEventListener('pageshow',resume);resume();
+</script></body></html>
