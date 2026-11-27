@@ -32,6 +32,21 @@ header{background:#fff;color:var(--ink);border-bottom:1px solid var(--line)}
 .staff-links a:hover{text-decoration:underline;text-underline-offset:3px}
 .staff-links a:focus-visible{outline:3px solid var(--wine);outline-offset:2px}
 @media(max-width:530px){.staff-links{margin-bottom:10px}.staff-links a{flex:1 1 auto;padding-inline:10px}}
+.role-settings{margin:0 0 14px}
+.role-settings summary{line-height:1.5}
+.role-settings fieldset{border:0;padding:0;margin:0 0 10px;min-width:0}
+.role-settings legend{font-size:.9rem;color:var(--soft);margin:0 0 4px}
+.role-options{display:flex;flex-wrap:wrap;gap:6px}
+.role-options label{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:6px 11px;border:1px solid var(--line);border-radius:8px;cursor:pointer}
+.role-options input{width:17px;height:17px;margin:0;accent-color:var(--wine)}
+.role-options label:has(:checked){border-color:var(--wine);background:#fbf1f5}
+.role-settings p{font-size:.9rem;color:var(--soft);margin:0 0 10px}
+#otherBox{padding:12px 16px;border-bottom:1px solid var(--line)}
+#otherBox h3{font-size:.95rem;color:var(--soft)}
+#otherAlerts{border:1px solid var(--line);border-radius:7px;overflow:hidden}
+#otherAlerts .active-alert{background:#f6f7f5;border-inline-start:0}
+#otherAlerts .alert-timing{background:#e5e8e3;color:#424e46}
+#otherAlerts .active-alert+.active-alert{border-color:var(--line)}
 </style></head><body><svg class="defs" aria-hidden="true"><defs>
 <symbol id="i-motor" viewBox="0 0 24 24"><rect x="8.5" y="4" width="7" height="16" rx="2"/><path d="M5 8q-2 4 0 8M2 6q-3 6 0 12m17-10q2 4 0 8m3-10q3 6 0 12"/></symbol><symbol id="i-map" viewBox="0 0 24 24"><path d="m3 8 9-5 9 5-9 5zM3 12l9 5 9-5M3 16l9 5 9-5"/></symbol><symbol id="i-bell" viewBox="0 0 24 24"><path d="M4 17h16l-2-3V9a6 6 0 0 0-12 0v5zM10 20h4"/></symbol><symbol id="i-silent" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3zM16 9l5 6m0-6-5 6"/></symbol><symbol id="i-play" viewBox="0 0 24 24"><path d="m7 4 12 8-12 8z" fill="currentColor" stroke-width="1"/></symbol><symbol id="i-pause" viewBox="0 0 24 24"><path d="M7 5v14M16 5v14" stroke-width="4"/></symbol><symbol id="i-prev" viewBox="0 0 24 24"><path d="M6 5v14m12-14-9 7 9 7z"/></symbol><symbol id="i-next" viewBox="0 0 24 24"><path d="M18 5v14M6 5l9 7-9 7z"/></symbol><symbol id="i-replay" viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/></symbol><symbol id="i-full" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></symbol></defs></svg>
 
@@ -41,8 +56,17 @@ header{background:#fff;color:var(--ink);border-bottom:1px solid var(--line)}
   <a class="chat-link" href="https://open.kakao.com/o/gVtD3vYi" target="_blank" rel="noopener noreferrer" aria-label="면접 진행요원 오픈채팅 (새 창)">면접 진행요원 오픈채팅</a>
   <a href="https://chem-interview-live-20261128.remin20.chatgpt.site/rehearsal" target="_blank" rel="noopener noreferrer" aria-label="리허설 바로가기 (새 창)">리허설 바로가기</a>
 </nav>
+<details class="panel extra role-settings" id="roleSettings">
+  <summary>내 담당 역할 <small id="roleSummary">전체 알림</small></summary>
+  <div class="content">
+    <p>맡은 역할을 모두 선택하세요. 해당 알림은 동선 위에 표시되고, 다른 역할의 알림은 아래에서 확인할 수 있습니다.</p>
+    <fieldset><legend>담당 역할</legend><div class="role-options" id="staffOptions"></div></fieldset>
+    <fieldset><legend>학생 이동 · 담당 장소</legend><div class="role-options" id="floorOptions"></div></fieldset>
+    <button type="button" id="clearRoles">전체 알림 보기</button>
+  </div>
+</details>
 <div class="layout"><section class="panel map"><div class="head"><h2><svg><use href="#i-map"/></svg>층별 동선</h2><span>화학관</span></div><div id="alerts" role="status" aria-label="현재 알림" aria-atomic="true"></div><div class="transit" id="transit" hidden></div><div id="mapArt"></div><div class="mapfoot"><span><i class="dash"></i>인솔 방향</span><span><i class="ring">✓</i>도착·인계</span><b id="mapScope"></b></div><div class="context" id="mapNote"></div></section>
-<section class="panel upcoming"><div class="head"><h2><svg aria-hidden="true"><use href="#i-bell"/></svg>다음 알림</h2></div><div id="next"></div></section>
+<section class="panel upcoming"><div id="otherBox" hidden><h3>다른 역할의 현재 알림</h3><div id="otherAlerts" aria-live="off"></div></div><div class="head"><h2><svg aria-hidden="true"><use href="#i-bell"/></svg>다음 알림</h2></div><div id="next"></div></section>
 <section class="panel progress"><div class="head"><h2>진행 중인 업무</h2><span id="currentCount"></span></div><div id="current"></div></section></div>
 <details class="panel extra"><summary>전체 시간표 <small>127건</small></summary><div class="content"><div class="filter"><label for="session">운영 구간</label><select id="session"><option>전체</option><option>오전</option><option>오후</option></select><button type="button" id="locate">현재 일정 찾기</button></div><ol id="list"></ol></div></details>
 <details class="panel extra"><summary>무음 알림 설정 · 진동 테스트</summary><div class="content settings"><p>휴대전화의 자동 날짜·시간을 켜고 이 화면을 열어 두세요. 화면 잠금이나 다른 앱 사용 중에는 알림이 지연되거나 생략될 수 있습니다. 다시 열면 현재 시각에 맞춰 표시합니다.</p><div class="row"><label><input type="checkbox" id="vib">진동 사용</label><button type="button" id="testVib">진동 테스트</button></div><p id="vibNote" role="status"></p><label for="offsets">사전 알림 시점 (초)</label><div class="row"><input id="offsets" type="text" value="90" maxlength="48" aria-describedby="offsetHint"><button type="button" id="save">적용</button></div><p id="offsetHint">기본 90초 전입니다. 여러 시점은 쉼표로 구분하여 최대 5개까지 입력하세요. 비워 두면 사전 알림이 꺼집니다.</p><p id="offsetResult" role="status"></p></div></details></main><noscript>실시간 시계와 알림을 사용하려면 브라우저에서 자바스크립트를 켜 주세요.</noscript>
@@ -606,7 +630,39 @@ function validOffsets(list){return Array.isArray(list)&&list.length<=5&&list.eve
 let saved={};try{saved=JSON.parse(localStorage.getItem(prefKey)||'{}')||{};}catch{}
 let offsets=validOffsets(saved.offsets)?saved.offsets:[90];
 let vibration=saved.vibration===true,alarms=buildAlarms(offsets),lastSecond=null,lastPulse=null;
-function savePrefs(){try{localStorage.setItem(prefKey,JSON.stringify({offsets,vibration}));}catch{}}
+const staffChoices = [
+  ['control','총괄'], ['wait','면접 전·후 대기장'], ['screening','스마트안경 탐지'],
+  ['read','문제열람실'], ['hall','고사장'], ['usher','학생 인솔 (강당 → 화학관)']
+];
+const floorChoices = [['move2','2층'], ['move3','3층'], ['move4','4층']];
+const roleNames = new Map([...staffChoices, ...floorChoices.map(([key, label])=>[key,'학생 이동 · '+label])]);
+let selectedRoles = new Set(Array.isArray(saved.roles)?saved.roles.filter(k=>roleNames.has(k)):[]);
+function seesAll(){return selectedRoles.size===0 || selectedRoles.has('control');}
+function isMine(event){return seesAll() || mapRoles(event).some(k=>selectedRoles.has(k));}
+function savePrefs(){try{localStorage.setItem(prefKey,JSON.stringify({offsets,vibration,roles:[...selectedRoles]}));}catch{}}
+function showRoleSelection(){
+  for(const input of roleInputs)input.checked=selectedRoles.has(input.value);
+  const names=[...roleNames].filter(([k])=>selectedRoles.has(k)).map(([,name])=>name);
+  put('roleSummary',selectedRoles.has('control')?'총괄 · 전체 알림':names.join(', ') || '전체 알림');
+  $('clearRoles').disabled=!selectedRoles.size;
+}
+function roleOptions(choices){
+  return choices.map(([key,label])=>'<label><input type="checkbox" name="staffRole" value="'+key+'">'+esc(label)+'</label>').join('');
+}
+$('staffOptions').innerHTML=roleOptions(staffChoices);
+$('floorOptions').innerHTML=roleOptions(floorChoices);
+const roleInputs=$('roleSettings').querySelectorAll('input[name="staffRole"]');
+function applyRoleSelection(){showRoleSelection();savePrefs();refresh(true);}
+for(const input of roleInputs)input.onchange=()=>{
+  if(input.checked){
+    if(input.value==='control')selectedRoles.clear();
+    else selectedRoles.delete('control');
+    selectedRoles.add(input.value);
+  }else selectedRoles.delete(input.value);
+  applyRoleSelection();
+};
+$('clearRoles').onclick=()=>{selectedRoles.clear();applyRoleSelection();};
+showRoleSelection();
 const supported=typeof navigator.vibrate==='function';
 function requestVibration(ms){try{return supported&&!document.hidden&&navigator.vibrate(ms);}catch{return false;}}
 $('vib').checked=vibration&&supported;$('vib').disabled=!supported;$('testVib').disabled=!supported;
@@ -629,14 +685,20 @@ function currentAlertRow(a){
    esc(title)+(a.kind==='advance'?' 예정':'')+'</strong><small>'+esc(staffOf(e))+' · 기준 <time>'+
    clockText(e.start)+'</time></small></div></div>';
 }
-function drawAlerts(active,t){
- const box=$('alerts');
- const idle=t<openTime?'현재 알림 없음 · 08:50 운영 시작':t>closeTime?'오늘의 면접 운영이 종료되었습니다.':'현재 알림 없음';
- html(box,active.length?active.map(currentAlertRow).join(''):'<p class="alert-idle">'+idle+'</p>');
+function drawActiveRows(box,rows,t,emptyText=''){
+ html(box,rows.length?rows.map(currentAlertRow).join(''):emptyText?'<p class="alert-idle">'+emptyText+'</p>':'');
  for(const node of box.querySelectorAll('[data-countdown]')){
    const seconds=String(Number(node.dataset.countdown)-t);
    if(node.textContent!==seconds)node.textContent=seconds;
  }
+}
+function drawAlerts(own,others,t){
+ const idle=t<openTime?'현재 알림 없음 · 08:50 운영 시작':t>closeTime?'오늘의 면접 운영이 종료되었습니다.':'현재 알림 없음';
+ const top=$('alerts');
+ top.hidden=!seesAll()&&!own.length;
+ drawActiveRows(top,own,t,top.hidden?'':idle);
+ $('otherBox').hidden=!others.length;
+ drawActiveRows($('otherAlerts'),others,t);
  const next=alarms.filter(a=>a.time>t);const times=[...new Set(next.map(a=>a.time))].slice(0,2);
  html($('next'),times.length?times.map(time=>'<div class="upitem"><div class="smallrow"><time>'+clockText(time)+'</time><em>'+remaining(time-t)+' 후</em></div>'+next.filter(a=>a.time===time).map(a=>'<b>'+esc(titleOf(a.event))+'</b><small>'+esc(a.kind==='countdown'?'5초 전 카운트다운':a.kind==='onTime'?'정각 알림':(a.event.start-time)+'초 전 안내')+'</small>').join('')+'</div>').join(''):'<div class="empty">남은 알림이 없습니다.</div>');
 }
@@ -671,25 +733,32 @@ let listNodes=[];
 function markList(t){const ids=new Set(dueEvents(t).map(e=>e.id));for(const li of listNodes)li.classList.toggle('now',ids.has(li.dataset.row));}
 $('session').onchange=renderList;
 $('locate').onclick=()=>{const t=Math.floor(timeOfDay(Date.now()));$('session').value='전체';renderList();const active=dueEvents(t);const row=active.at(-1)||events.find(e=>e.start>=t)||events.at(-1);const li=listNodes.find(l=>l.dataset.row===row.id);if(li)$('list').scrollTop+=li.getBoundingClientRect().top-$('list').getBoundingClientRect().top;};
-let active=[],groups=[];
+let ownActive=[],highlightRoles=[],groups=[];
 function refresh(force=false){
  if(document.hidden)return;
  const now=Date.now(),real=timeOfDay(now),t=Math.floor(real);
  if(!force&&lastSecond===t&&!groups.some(g=>movingPhases.has(g.phase)||g.phase==='seating'||g.checking))return;
  if(force||lastSecond!==t){
-   const prev=lastSecond;lastSecond=t;active=liveAlerts(t,alarms);
+   const prev=lastSecond;lastSecond=t;
+   ownActive=[];
+   const others=[];
+   for(const alarm of liveAlerts(t,alarms)){
+     if(isMine(alarm.event))ownActive.push(alarm);
+     else others.push(alarm);
+   }
+   highlightRoles=[...new Set(ownActive.flatMap(a=>mapRoles(a.event)))].filter(k=>seesAll()||selectedRoles.has(k));
    put('clock',fullClock.format(now));put('clockdate',fullDate.format(now));
    put('state',t<openTime?'시작 전':t>=closeTime?'운영 종료':t<lunch.start?'오전 운영':t<pmEntry.start?'오전조 이동': '오후 운영');
    const ns=visibleCohorts(t);
    put('mapScope',ns.length?groupName(ns[0]).slice(0,2)+'–'+groupName(ns.at(-1)):t<amEntry.start?'오전 입실 전':t<pmEntry.start?'조 교대':'운영 종료');
-   transit(t);drawAlerts(active,t);currentJobs(dueEvents(t),t);markList(t);
+   transit(t);drawAlerts(ownActive,others,t);currentJobs(dueEvents(t),t);markList(t);
    if(!force&&prev!==null&&t>=prev&&t-prev<=2&&vibration&&lastPulse!==t){
-     const pulse=active.some(a=>a.kind==='onTime'&&t===a.time)?350:active.some(a=>a.kind==='countdown')?55:active.some(a=>a.kind==='advance'&&t===a.time)?120:0;
+     const pulse=ownActive.some(a=>a.kind==='onTime'&&t===a.time)?350:ownActive.some(a=>a.kind==='countdown')?55:ownActive.some(a=>a.kind==='advance'&&t===a.time)?120:0;
      if(pulse){requestVibration(pulse);lastPulse=t;}
    }
  }
  groups=visibleCohorts(t).map(n=>groupState(n,real));
- renderMap({time:real,motion:real,groups,roles:[...new Set(active.flatMap(a=>mapRoles(a.event))) ]});
+ renderMap({time:real,motion:real,groups,roles:highlightRoles});
  put('mapNote',floorNote(groups,t));
 }
 renderList();refresh(true);
